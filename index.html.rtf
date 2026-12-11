@@ -1,0 +1,1322 @@
+{\rtf1\ansi\ansicpg949\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww14460\viewh11900\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="ko">\
+<head>\
+  <meta charset="UTF-8">\
+  <meta name="viewport" content="width=device-width, initial-scale=1">\
+  <title>\uc0\u49324 \u53804 \u47532 Q \'b7 \u44221 \u45224  \u48169 \u50616  \u51020 \u49457  & \u50613 \u50577  \u44032 \u51060 \u46300 </title>\
+  <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">\
+  <link href="https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff" rel="preload" as="font" type="font/woff" crossorigin>\
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">\
+  \
+  <style>\
+    @font-face \{\
+      font-family: 'GmarketSans';\
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');\
+      font-weight: 500;\
+      font-style: normal;\
+    \}\
+    @font-face \{\
+      font-family: 'GmarketSans';\
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');\
+      font-weight: 700;\
+      font-style: normal;\
+    \}\
+\
+    :root \{\
+      --theme-pink: #ec407a;\
+      --theme-pink-soft: #fce4ec;\
+      --theme-purple: #7b1fa2;\
+      --theme-purple-soft: #f3e5f5;\
+      --theme-gradient: linear-gradient(135deg, #f48fb1 0%, #ce93d8 50%, #9575cd 100%);\
+      --theme-btn-gradient: linear-gradient(135deg, #ec407a 0%, #8e24aa 100%);\
+      --theme-bg-gradient: linear-gradient(160deg, #fff5f8 0%, #f8f3fc 55%, #f3f0fa 100%);\
+\
+      --danger-red: #d93025;\
+      --danger-soft: #fdecea;\
+      --success-green: #2e7d32;\
+      --success-soft: #e8f5e9;\
+      --warn-amber: #ef6c00;\
+      --warn-soft: #fff3e0;\
+\
+      --appbar-bg: rgba(255, 255, 255, 0.88);\
+      --surface-color: rgba(255, 255, 255, 0.94);\
+      --surface-sub: #ffffff;\
+      --surface-muted: #fcf9fe;\
+      --result-bg: linear-gradient(145deg, #fff8fb 0%, #f9f3fc 100%);\
+      --result-border: #f3d1e6;\
+      --track-line: #f4ebf8;\
+      --text-primary: #281e30;\
+      --text-secondary: #685b73;\
+      --border-color: #eadcf0;\
+      --shadow-soft: 0 6px 24px rgba(142, 36, 170, 0.07);\
+      --shadow-hover: 0 10px 28px rgba(236, 64, 122, 0.14);\
+\
+      --font-body: 'SUIT', -apple-system, BlinkMacSystemFont, sans-serif;\
+      --font-display: 'GmarketSans', 'SUIT', sans-serif;\
+    \}\
+\
+    body.dark-mode \{\
+      --theme-pink: #f48fb1;\
+      --theme-pink-soft: rgba(236, 64, 122, 0.18);\
+      --theme-purple: #ce93d8;\
+      --theme-purple-soft: rgba(171, 71, 188, 0.22);\
+      --theme-gradient: linear-gradient(135deg, #880e4f 0%, #4a148c 55%, #311b92 100%);\
+      --theme-btn-gradient: linear-gradient(135deg, #d81b60 0%, #7b1fa2 100%);\
+      --theme-bg-gradient: linear-gradient(160deg, #131018 0%, #1a1423 55%, #16121f 100%);\
+\
+      --danger-red: #ff8a80;\
+      --danger-soft: rgba(217, 48, 37, 0.2);\
+      --success-green: #81c784;\
+      --success-soft: rgba(46, 125, 50, 0.22);\
+      --warn-amber: #ffb74d;\
+      --warn-soft: rgba(239, 108, 0, 0.22);\
+\
+      --appbar-bg: rgba(24, 19, 32, 0.88);\
+      --surface-color: rgba(33, 27, 44, 0.95);\
+      --surface-sub: #2a2238;\
+      --surface-muted: #241d31;\
+      --result-bg: linear-gradient(145deg, #2b2138 0%, #241c30 100%);\
+      --result-border: #4a375c;\
+      --track-line: #362a45;\
+      --text-primary: #f3edf7;\
+      --text-secondary: #b7a9c4;\
+      --border-color: #3d314d;\
+      --shadow-soft: 0 8px 28px rgba(0, 0, 0, 0.35);\
+      --shadow-hover: 0 10px 30px rgba(236, 64, 122, 0.25);\
+    \}\
+\
+    * \{ box-sizing: border-box; margin: 0; padding: 0; font-family: var(--font-body); \}\
+    body \{ background: var(--theme-bg-gradient); min-height: 100vh; color: var(--text-primary); line-height: 1.55; letter-spacing: -0.015em; transition: background 0.25s ease, color 0.25s ease; \}\
+\
+    .app-bar \{ background: var(--appbar-bg); backdrop-filter: blur(12px); min-height: 68px; padding: 10px 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 100; flex-wrap: wrap; gap: 10px; \}\
+    .app-brand \{ display: flex; align-items: center; gap: 12px; \}\
+    .brand-icon-box \{ width: 38px; height: 38px; border-radius: 12px; background: var(--theme-btn-gradient); display: flex; align-items: center; justify-content: center; color: white; box-shadow: 0 4px 10px rgba(236, 64, 122, 0.25); \}\
+    .app-title-text \{ font-family: var(--font-display); font-size: 19px; font-weight: 700; color: var(--text-primary); letter-spacing: -0.4px; padding-top: 2px; \}\
+    .brand-pill \{ font-family: var(--font-display); background: var(--theme-purple-soft); color: var(--theme-purple); border: 1px solid var(--border-color); padding: 4px 11px 3px; border-radius: 20px; font-size: 12px; font-weight: 700; \}\
+\
+    .header-right \{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; \}\
+    .api-key-bar \{ display: flex; align-items: center; gap: 6px; \}\
+    .api-key-input \{ padding: 6px 11px; border-radius: 8px; border: 1.5px solid var(--border-color); background: var(--surface-sub); color: var(--text-primary); font-size: 12.5px; width: 200px; \}\
+    .api-key-input:focus \{ outline: none; border-color: var(--theme-pink); \}\
+\
+    .api-warning-banner \{ background: var(--warn-soft); border-bottom: 1px solid rgba(255, 152, 0, 0.35); color: var(--warn-amber); font-size: 13px; font-weight: 700; padding: 9px 20px; text-align: center; \}\
+\
+    .user-info \{ display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text-secondary); \}\
+    .badge-admin \{ background-color: var(--theme-pink-soft); color: var(--theme-pink); border: 1px solid rgba(236, 64, 122, 0.35); padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 700; \}\
+\
+    .hero-banner \{ background: var(--theme-gradient); border-radius: 18px; padding: 24px 28px; margin-bottom: 22px; color: white; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 8px 24px rgba(171, 71, 188, 0.18); position: relative; overflow: hidden; \}\
+    .hero-title \{ font-family: var(--font-display); font-size: 27px; font-weight: 700; line-height: 1.2; letter-spacing: -0.5px; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.22); \}\
+    .hero-subtitle \{ font-size: 13.5px; font-weight: 500; opacity: 0.95; margin-top: 5px; \}\
+    .hero-banner-desc \{ text-align: right; font-size: 13px; line-height: 1.55; background: rgba(255, 255, 255, 0.16); backdrop-filter: blur(6px); padding: 11px 16px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.25); \}\
+\
+    .container \{ max-width: 880px; margin: 28px auto; padding: 0 16px 40px; \}\
+    .card \{ background-color: var(--surface-color); border-radius: 16px; border: 1px solid var(--border-color); padding: 26px; margin-bottom: 22px; box-shadow: var(--shadow-soft); \}\
+    .card-title \{ font-family: var(--font-display); font-size: 18px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; color: var(--text-primary); \}\
+\
+    .input-group \{ margin-bottom: 16px; \}\
+    .input-group label \{ display: block; font-size: 13px; font-weight: 700; color: var(--text-secondary); margin-bottom: 6px; \}\
+    .m-input, .m-select, .m-textarea \{ width: 100%; padding: 12px 15px; border: 1.5px solid var(--border-color); border-radius: 10px; font-size: 15px; color: var(--text-primary); background: var(--surface-sub); transition: all 0.2s; \}\
+    .m-input:focus, .m-select:focus, .m-textarea:focus \{ outline: none; border-color: var(--theme-pink); box-shadow: 0 0 0 3px rgba(236, 64, 122, 0.18); \}\
+\
+    .btn \{ display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 18px; border-radius: 10px; font-size: 14px; font-weight: 700; cursor: pointer; border: none; transition: all 0.2s; \}\
+    .btn-primary \{ background: var(--theme-btn-gradient); color: white; box-shadow: 0 4px 12px rgba(236, 64, 122, 0.22); \}\
+    .btn-primary:hover \{ transform: translateY(-1px); box-shadow: var(--shadow-hover); \}\
+    .btn-outlined \{ background-color: var(--surface-sub); color: var(--theme-purple); border: 1.5px solid var(--border-color); \}\
+    .btn-outlined:hover \{ background-color: var(--theme-purple-soft); \}\
+    .btn-audio \{ background: var(--theme-btn-gradient); color: white; \}\
+    .btn-slow \{ background: var(--surface-sub); color: var(--theme-pink); border: 1.5px solid rgba(236, 64, 122, 0.45); \}\
+    .btn-approve \{ background: var(--success-soft); color: var(--success-green); border: 1.5px solid rgba(76, 175, 80, 0.45); \}\
+    .btn-needs-edit \{ background: var(--warn-soft); color: var(--warn-amber); border: 1.5px solid rgba(255, 152, 0, 0.45); \}\
+    .btn-bookmark-active \{ background: var(--theme-pink-soft); color: var(--theme-pink); border: 1.5px solid rgba(236, 64, 122, 0.45); \}\
+    .btn-sm \{ padding: 6px 12px; font-size: 13px; border-radius: 8px; \}\
+    .btn-danger \{ background-color: transparent; color: var(--danger-red); padding: 6px 10px; \}\
+\
+    .tabs \{ display: flex; gap: 6px; padding: 6px; margin-bottom: 22px; background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 14px; box-shadow: var(--shadow-soft); \}\
+    .tab-btn \{ flex: 1; padding: 12px 10px; background: transparent; border: none; border-radius: 10px; font-size: 14px; font-weight: 700; color: var(--text-secondary); cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; transition: all 0.2s; \}\
+    .tab-btn.active \{ background: var(--theme-btn-gradient); color: white; box-shadow: 0 4px 10px rgba(142, 36, 170, 0.2); \}\
+\
+    .search-form-grid \{ display: flex; flex-direction: column; gap: 10px; \}\
+    .search-bar \{ display: flex; gap: 10px; \}\
+    .subtext-row \{ display: flex; align-items: center; gap: 8px; \}\
+    .subtext-badge \{ background: var(--theme-purple-soft); color: var(--theme-purple); font-size: 12px; font-weight: 700; padding: 6px 11px; border-radius: 8px; white-space: nowrap; border: 1px solid var(--border-color); \}\
+\
+    .result-box \{ margin-top: 24px; padding: 22px; border-radius: 14px; background: var(--result-bg); border: 1.5px solid var(--result-border); \}\
+    .result-header \{ display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; \}\
+    .source-badge \{ display: inline-flex; align-items: center; gap: 4px; padding: 4px 11px; border-radius: 12px; font-size: 12px; font-weight: 700; \}\
+    .source-tts \{ background: var(--theme-purple-soft); color: var(--theme-purple); \}\
+    .source-verified \{ background: var(--success-soft); color: var(--success-green); border: 1px solid rgba(76, 175, 80, 0.4); \}\
+\
+    .context-pill-box \{ margin-top: 10px; padding: 9px 13px; border-radius: 9px; background: var(--surface-sub); border: 1px solid var(--border-color); font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; \}\
+    .admin-verdict-bar \{ margin-top: 14px; padding: 12px 16px; border-radius: 12px; background: var(--surface-sub); border: 1.5px dashed var(--theme-purple); display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; \}\
+\
+    .ap-chips \{ display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; \}\
+    .ap-chip \{ padding: 5px 13px; border-radius: 16px; font-weight: 700; font-size: 14px; \}\
+    .ap-H \{ background: var(--theme-btn-gradient); color: white; \}\
+    .ap-L \{ background-color: var(--surface-sub); color: var(--text-primary); border: 1px solid var(--border-color); \}\
+    .ap-dash \{ display: flex; align-items: center; color: var(--theme-purple); font-weight: bold; \}\
+\
+    .pitch-block-card \{ background: var(--surface-sub); border: 1px solid var(--border-color); border-radius: 14px; padding: 18px 20px; margin: 16px 0; overflow-x: auto; \}\
+    .pitch-block-header \{ display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; font-size: 13px; color: var(--text-secondary); font-weight: 700; flex-wrap: wrap; gap: 8px; \}\
+    .pitch-legend \{ display: flex; gap: 12px; font-size: 12px; font-weight: 600; \}\
+    .legend-item \{ display: inline-flex; align-items: center; gap: 5px; \}\
+    .legend-dot \{ width: 10px; height: 10px; border-radius: 3px; \}\
+\
+    .syllable-track \{ display: flex; align-items: flex-end; justify-content: center; gap: 12px; min-height: 148px; padding: 12px 8px 6px; background-image: linear-gradient(to bottom, var(--track-line) 1px, transparent 1px); background-size: 100% 34px; border-radius: 10px; \}\
+    .word-gap \{ width: 14px; flex-shrink: 0; \}\
+    .syllable-step-col \{ display: flex; flex-direction: column; align-items: center; width: 56px; flex-shrink: 0; transition: transform 0.15s ease; \}\
+    .syllable-step-col.is-speaking \{ transform: translateY(-4px) scale(1.06); \}\
+    .syllable-step-col.is-speaking .tone-bar \{ box-shadow: 0 0 0 3px rgba(236, 64, 122, 0.4), 0 8px 18px rgba(142, 36, 170, 0.35); filter: brightness(1.1); \}\
+    .syllable-step-col.is-speaking .syllable-label \{ background: var(--theme-btn-gradient); color: white; border-color: transparent; \}\
+\
+    .bar-stage \{ height: 96px; width: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; \}\
+    .tone-bar \{ width: 44px; border-radius: 10px 10px 6px 6px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 6px; color: white; font-family: var(--font-display); font-size: 12px; font-weight: 700; transition: all 0.2s ease; \}\
+    .tone-H \{ height: 90px; background: linear-gradient(180deg, #ec407a 0%, #d81b60 100%); \}\
+    .tone-M \{ height: 60px; background: linear-gradient(180deg, #ab47bc 0%, #8e24aa 100%); \}\
+    .tone-L \{ height: 34px; background: linear-gradient(180deg, #90a4ae 0%, #607d8b 100%); \}\
+\
+    .syllable-label \{ margin-top: 8px; width: 44px; height: 36px; border-radius: 9px; background: var(--surface-muted); border: 1.5px solid var(--border-color); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--text-primary); \}\
+\
+    .tone-editor-box \{ background: var(--surface-muted); border: 1.5px solid var(--border-color); border-radius: 12px; padding: 16px; margin-bottom: 16px; \}\
+    .tone-editor-grid \{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; \}\
+    .tone-edit-col \{ background: var(--surface-sub); border: 1px solid var(--border-color); border-radius: 10px; padding: 8px 6px; display: flex; flex-direction: column; align-items: center; min-width: 56px; \}\
+    .tone-edit-char \{ font-family: var(--font-display); font-size: 16px; font-weight: 700; margin-bottom: 6px; padding-bottom: 4px; border-bottom: 1px solid var(--border-color); width: 100%; text-align: center; \}\
+    .tone-choice-btn \{ width: 42px; height: 25px; margin: 2px 0; border: 1px solid var(--border-color); background: var(--surface-muted); border-radius: 6px; font-size: 11px; font-weight: 700; color: var(--text-secondary); cursor: pointer; \}\
+    .tone-choice-btn.active-H \{ background: #ec407a; color: white; border-color: #ec407a; \}\
+    .tone-choice-btn.active-M \{ background: #8e24aa; color: white; border-color: #8e24aa; \}\
+    .tone-choice-btn.active-L \{ background: #607d8b; color: white; border-color: #607d8b; \}\
+\
+    .disclaimer-notice \{ margin-top: 14px; padding: 11px 14px; border-radius: 9px; background-color: var(--surface-muted); border: 1px solid var(--border-color); color: var(--text-secondary); font-size: 12.5px; line-height: 1.5; display: flex; align-items: flex-start; gap: 7px; \}\
+    .reject-box \{ margin-top: 22px; padding: 18px 20px; border-radius: 12px; background-color: var(--danger-soft); border: 1.5px solid rgba(236, 64, 122, 0.4); color: var(--theme-pink); display: flex; align-items: flex-start; gap: 12px; \}\
+\
+    .sentence-item \{ border-bottom: 1px solid var(--border-color); padding: 20px 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; \}\
+    .sentence-item:last-child \{ border-bottom: none; \}\
+    .sentence-content \{ flex: 1; min-width: 0; \}\
+    .sentence-text \{ font-family: var(--font-display); font-size: 18px; font-weight: 700; margin-bottom: 6px; \}\
+    .sentence-ap \{ display: inline-block; background-color: var(--theme-purple-soft); color: var(--theme-purple); font-weight: 700; padding: 3px 10px; border-radius: 6px; font-size: 13px; margin-bottom: 6px; \}\
+    .sentence-desc \{ font-size: 14px; color: var(--text-secondary); margin-top: 8px; \}\
+    .sentence-date \{ font-size: 12px; color: var(--text-secondary); opacity: 0.8; margin-top: 6px; \}\
+\
+    .status-badge \{ display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 700; \}\
+    .status-wait \{ background: var(--warn-soft); color: var(--warn-amber); \}\
+    .status-done \{ background: var(--success-soft); color: var(--success-green); \}\
+\
+    .auth-container \{ max-width: 420px; margin: 48px auto; \}\
+    .auth-hero \{ background: var(--theme-gradient); border-radius: 16px 16px 0 0; padding: 28px 24px; color: white; text-align: center; \}\
+    .auth-card-body \{ border-radius: 0 0 16px 16px; margin-top: 0; border-top: none; \}\
+\
+    #snackbar \{ visibility: hidden; min-width: 280px; background: #3a2347; color: #fff; text-align: center; border-radius: 10px; padding: 14px 20px; position: fixed; z-index: 1000; left: 50%; bottom: 30px; transform: translateX(-50%); font-size: 14px; font-weight: 600; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); \}\
+    #snackbar.show \{ visibility: visible; animation: fadein 0.3s, fadeout 0.3s 2.7s; \}\
+    @keyframes fadein \{ from \{bottom: 0; opacity: 0;\} to \{bottom: 30px; opacity: 1;\} \}\
+    @keyframes fadeout \{ from \{bottom: 30px; opacity: 1;\} to \{bottom: 0; opacity: 0;\} \}\
+\
+    #loader \{ display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(20, 15, 28, 0.45); backdrop-filter: blur(3px); z-index: 999; justify-content: center; align-items: center; \}\
+    .spinner \{ border: 4px solid rgba(255, 255, 255, 0.25); border-top: 4px solid var(--theme-pink); border-radius: 50%; width: 42px; height: 42px; animation: spin 0.9s linear infinite; \}\
+    @keyframes spin \{ 0% \{ transform: rotate(0deg); \} 100% \{ transform: rotate(360deg); \} \}\
+    .hidden \{ display: none !important; \}\
+\
+    @media (max-width: 640px) \{\
+      .app-bar \{ padding: 10px 16px; \}\
+      .hero-banner \{ flex-direction: column; align-items: flex-start; gap: 12px; \}\
+      .hero-banner-desc \{ text-align: left; width: 100%; \}\
+      .search-bar, .subtext-row \{ flex-direction: column; align-items: stretch; \}\
+      .syllable-track \{ justify-content: flex-start; \}\
+    \}\
+  </style>\
+</head>\
+<body>\
+\
+  <div id="loader"><div class="spinner"></div></div>\
+  <div id="snackbar"></div>\
+\
+  <header class="app-bar">\
+    <div class="app-brand">\
+      <div class="brand-icon-box">\
+        <span class="material-icons" style="font-size: 22px;">graphic_eq</span>\
+      </div>\
+      <span class="app-title-text">\uc0\u44221 \u45224  \u48169 \u50616  AP \u44032 \u51060 \u46300 </span>\
+      <span class="brand-pill">\uc0\u49324 \u53804 \u47532 Q</span>\
+    </div>\
+    <div class="header-right">\
+      <!-- \uc0\u49324 \u50857 \u51088  Gemini API \u53412  \u51077 \u47141 \u52285  (sessionStorage \u51076 \u49884  \u51200 \u51109 ) -->\
+      <div class="api-key-bar">\
+        <input type="password" id="geminiKeyInput" class="api-key-input" placeholder="Gemini API \uc0\u53412  \u51077 \u47141  (AIza...)" onkeyup="if(event.key==='Enter') saveGeminiKey()">\
+        <button type="button" class="btn btn-outlined btn-sm" onclick="toggleKeyVisibility()" title="\uc0\u53412  \u48372 \u44592 /\u49704 \u44592 \u44592 ">\
+          <span class="material-icons" id="keyEyeIcon" style="font-size: 16px;">visibility</span>\
+        </button>\
+        <button type="button" class="btn btn-primary btn-sm" onclick="saveGeminiKey()">\uc0\u53412  \u51201 \u50857 </button>\
+      </div>\
+\
+      <button type="button" class="btn btn-outlined btn-sm" id="darkModeBtn" onclick="toggleDarkMode()">\
+        <span class="material-icons" id="darkModeIcon" style="font-size: 16px;">dark_mode</span>\
+        <span id="darkModeText">\uc0\u45796 \u53356 \u47784 \u46300 </span>\
+      </button>\
+\
+      <div id="headerUserArea" class="user-info hidden">\
+        <span><strong id="displayUserId" style="color: var(--theme-purple);"></strong>\uc0\u45784 </span>\
+        <span id="adminBadge" class="badge-admin hidden">\uc0\u44288 \u47532 \u51088 </span>\
+        <button class="btn btn-outlined btn-sm" onclick="logout()">\uc0\u47196 \u44536 \u50500 \u50883 </button>\
+      </div>\
+    </div>\
+  </header>\
+\
+  <!-- Gemini API \uc0\u53412  \u48120 \u51077 \u47141  \u49884  \u50504 \u45236  \u48176 \u45320  -->\
+  <div id="apiKeyMissingBanner" class="api-warning-banner">\
+    \uc0\u9888 \u65039  Gemini API \u53412 \u44032  \u51077 \u47141 \u46104 \u51648  \u50506 \u50520 \u49845 \u45768 \u45796 . \u50864 \u52769  \u49345 \u45800  \u51077 \u47141 \u52285 \u50640  \u48376 \u51064 \u51032  Gemini API \u53412 \u47484  \u51077 \u47141 \u54644  \u51452 \u49464 \u50836 . (\u51077 \u47141 \u46108  \u53412 \u45716  \u54788 \u51116  \u53485 \u51032  sessionStorage\u50640 \u47564  \u51076 \u49884  \u51200 \u51109 \u46104 \u47728 , \u53485 \u51012  \u45803 \u51004 \u47732  \u51088 \u46041  \u49325 \u51228 \u46121 \u45768 \u45796 .)\
+  </div>\
+\
+  <!-- 1. \uc0\u47196 \u44536 \u51064  / \u54924 \u50896 \u44032 \u51077  \u54868 \u47732  -->\
+  <div id="authSection" class="container auth-container">\
+    <div class="auth-hero">\
+      <div style="font-family: var(--font-display); font-size: 28px; font-weight: 700;">\uc0\u49324 \u53804 \u47532 Q</div>\
+      <div style="font-size: 13.5px; opacity: 0.92; margin-top: 5px;">\uc0\u44221 \u45224  \u48169 \u50616  \u49892 \u51228  \u51020 \u49457  &amp; \u51649 \u44288 \u51201  \u49457 \u51312  \u44032 \u51060 \u46300 </div>\
+    </div>\
+    <div class="card auth-card-body">\
+      <div class="card-title" style="justify-content: center; font-size: 20px; margin-bottom: 20px;">\
+        <span id="authTitle">\uc0\u47196 \u44536 \u51064 </span>\
+      </div>\
+      <p style="font-size: 12.5px; color: var(--text-secondary); text-align: center; margin-bottom: 14px;">\
+        \uc0\u44592 \u48376  \u44288 \u47532 \u51088  \u44228 \u51221 : <strong>admin</strong> / <strong>1234</strong> (\u51068 \u48152  \u49324 \u50857 \u51088 \u45716  \u54924 \u50896 \u44032 \u51077  \u54980  \u51060 \u50857 )\
+      </p>\
+      \
+      <div class="input-group">\
+        <label for="userIdInput">\uc0\u50500 \u51060 \u46356 </label>\
+        <input type="text" id="userIdInput" class="m-input" placeholder="\uc0\u50500 \u51060 \u46356 \u47484  \u51077 \u47141 \u54616 \u49464 \u50836 " onkeyup="if(event.key==='Enter') handleAuth()">\
+      </div>\
+      \
+      <div class="input-group">\
+        <label for="userPwInput">\uc0\u48708 \u48128 \u48264 \u54840 </label>\
+        <input type="password" id="userPwInput" class="m-input" placeholder="\uc0\u48708 \u48128 \u48264 \u54840 \u47484  \u51077 \u47141 \u54616 \u49464 \u50836 " onkeyup="if(event.key==='Enter') handleAuth()">\
+      </div>\
+\
+      <button id="authSubmitBtn" class="btn btn-primary" style="width: 100%; margin-top: 8px; padding: 12px;" onclick="handleAuth()">\
+        \uc0\u47196 \u44536 \u51064 \u54616 \u44592 \
+      </button>\
+\
+      <div style="text-align: center; margin-top: 16px;">\
+        <button id="toggleAuthModeBtn" class="btn" style="color: var(--theme-purple); background: none; font-size: 13px;" onclick="toggleAuthMode()">\
+          \uc0\u44228 \u51221 \u51060  \u50630 \u51004 \u49888 \u44032 \u50836 ? \u54924 \u50896 \u44032 \u51077 \
+        </button>\
+      </div>\
+    </div>\
+  </div>\
+\
+  <!-- 2. \uc0\u47700 \u51064  \u49436 \u48708 \u49828  \u54868 \u47732  -->\
+  <div id="mainSection" class="container hidden">\
+    <div class="hero-banner">\
+      <div>\
+        <div class="hero-title">\uc0\u49324 \u53804 \u47532 Q</div>\
+        <div class="hero-subtitle">\uc0\u44221 \u45224  \u48169 \u50616  \u49345 \u54889 \u48324  \u51020 \u49457  \u54633 \u49457  &amp; \u51020 \u51208 \u48324  \u51020 \u51221  \u48660 \u47197  \u44032 \u51060 \u46300 </div>\
+      </div>\
+      <div class="hero-banner-desc">\
+        \uc0\u45824 \u49324 \u50752  \u49345 \u54889 (\u44292 \u54840  \u51648 \u47928 )\u51012  \u54632 \u44760  \u51077 \u47141 \u54616 \u47732 <br>\
+        \uc0\u47589 \u46973 \u50640  \u47582 \u45716  \u44221 \u45224  \u50613 \u50577  \u51020 \u49457 \u44284  \u49457 \u51312  \u48660 \u47197 \u51060  \u49892 \u49884 \u44036  \u52636 \u47141 \u46121 \u45768 \u45796 \
+      </div>\
+    </div>\
+    \
+    <div class="tabs">\
+      <button class="tab-btn active" id="tabSearch" onclick="switchTab('search')">\
+        <span class="material-icons" style="font-size: 19px;">record_voice_over</span> \uc0\u50613 \u50577  \u46307 \u44592 \'b7\u48516 \u49437 \
+      </button>\
+      <button class="tab-btn" id="tabBookmark" onclick="switchTab('bookmark')">\
+        <span class="material-icons" style="font-size: 19px;">bookmark</span> \uc0\u48513 \u47560 \u53356 \
+      </button>\
+      <button class="tab-btn" id="tabInquiry" onclick="switchTab('inquiry')">\
+        <span class="material-icons" style="font-size: 19px;">support_agent</span> \uc0\u47928 \u51032 \'b7\u50724 \u47448 \u51228 \u48372 \
+      </button>\
+      <button class="tab-btn hidden" id="tabAdminData" onclick="switchTab('adminData')">\
+        <span class="material-icons" style="font-size: 19px;">tune</span> \uc0\u54644 \u49444 \'b7\u45936 \u51060 \u53552  \u44288 \u47532 \
+      </button>\
+      <button class="tab-btn hidden" id="tabAdminInq" onclick="switchTab('adminInq')">\
+        <span class="material-icons" style="font-size: 19px;">inbox</span> \uc0\u51228 \u48372  \u54869 \u51064 \
+      </button>\
+    </div>\
+\
+    <!-- \uc0\u54868 \u47732  1: \u50613 \u50577  \u46307 \u44592  \u48143  \u51649 \u44288 \u51201  \u51020 \u51208  \u48660 \u47197  \u48516 \u49437  -->\
+    <div id="viewSearch" class="card">\
+      <div class="card-title">\
+        <span class="material-icons" style="color: var(--theme-pink);">graphic_eq</span>\
+        \uc0\u44221 \u45224  \u48169 \u50616  \u45824 \u49324  &amp; \u49345 \u54889  \u51648 \u47928  \u51077 \u47141 \
+      </div>\
+      <p style="font-size: 14px; color: var(--text-secondary); margin-bottom: 16px;">\
+        \uc0\u45824 \u49324 \u50752  <strong>\u49345 \u54889 /\u44292 \u54840  \u51648 \u47928 (\u49436 \u48652 \u53581 \u49828 \u53944 )</strong>\u51012  \u51077 \u47141 \u54616 \u47732  \u47928 \u47589 \u44284  \u44048 \u51221 \u51060  \u48152 \u50689 \u46108  \u44221 \u45224  \u54868 \u51088  \u51020 \u49457 \u44284  \u49457 \u51312  \u48660 \u47197 \u51012  \u48372 \u50668 \u51469 \u45768 \u45796 .\
+      </p>\
+\
+      <div class="search-form-grid">\
+        <div class="search-bar">\
+          <input type="text" id="searchInput" class="m-input" placeholder="\uc0\u45824 \u49324  \u51077 \u47141  (\u50696 : \u48165  \u47943 \u45208 , \u45768  \u50612 \u45936  \u44032 \u45432 , \u45800 \u46356  \u54644 \u46972 )" onkeyup="if(event.key==='Enter') searchSentence()">\
+          <button class="btn btn-primary" onclick="searchSentence()" style="white-space: nowrap;">\
+            <span class="material-icons" style="font-size: 18px;">play_arrow</span> \uc0\u51020 \u49457 \'b7\u50613 \u50577  \u48516 \u49437 \
+          </button>\
+        </div>\
+        <div class="subtext-row">\
+          <span class="subtext-badge">\uc0\u55356 \u57261  \u49345 \u54889  \'b7 \u44292 \u54840  \u51648 \u47928  (\u49440 \u53469 )</span>\
+          <input type="text" id="subtextInput" class="m-input" style="font-size: 14px; padding: 10px 14px;" placeholder="\uc0\u50696 : (\u45796 \u44536 \u52824 \u46319 \u51060  \u54868 \u45212  \u50612 \u51312 \u47196 ) \u46608 \u45716  (\u45796 \u51221 \u54616 \u44172  \u50504 \u48512 \u47484  \u47931 \u45716  \u49345 \u54889 )" onkeyup="if(event.key==='Enter') searchSentence()">\
+        </div>\
+      </div>\
+\
+      <!-- \uc0\u44208 \u44284  \u50689 \u50669  -->\
+      <div id="searchResultArea" class="hidden">\
+        <div class="result-box">\
+          <div class="result-header">\
+            <div>\
+              <span id="resSourceBadge" class="source-badge source-tts">\uc0\u55357 \u56586  \u51088 \u46041  \u52628 \u52636  \u49457 \u51312  \u48660 \u47197 </span>\
+              <div style="display: flex; align-items: center; gap: 8px; margin-top: 8px; flex-wrap: wrap;">\
+                <div id="resSentence" style="font-family: var(--font-display); font-size: 22px; font-weight: 700;"></div>\
+                <button type="button" class="btn btn-audio btn-sm" onclick="playSyncedAudio(1.0)">\
+                  <span class="material-icons" style="font-size: 17px;">volume_up</span> 1.0x \uc0\u46307 \u44592 \
+                </button>\
+                <button type="button" class="btn btn-slow btn-sm" onclick="playSyncedAudio(0.75)">\
+                  <span class="material-icons" style="font-size: 16px;">slow_motion_video</span> 0.75x \uc0\u45712 \u47532 \u44172 \
+                </button>\
+              </div>\
+            </div>\
+            <div id="userResultActions" style="display: flex; gap: 8px;">\
+              <button id="bookmarkActionBtn" class="btn btn-outlined btn-sm" onclick="handleToggleBookmark()">\
+                <span class="material-icons" style="font-size: 16px;">bookmark_border</span>\
+                <span id="bookmarkBtnText">\uc0\u48513 \u47560 \u53356  \u51200 \u51109 </span>\
+              </button>\
+              <button class="btn btn-outlined btn-sm" onclick="goReportCurrentSentence()">\
+                <span class="material-icons" style="font-size: 16px;">flag</span> \uc0\u50724 \u47448  \u51228 \u48372 \
+              </button>\
+            </div>\
+          </div>\
+\
+          <div id="resContextPill" class="context-pill-box hidden"></div>\
+\
+          <!-- \uc0\u44288 \u47532 \u51088  \u54032 \u51221  \u48148  -->\
+          <div id="adminVerdictBar" class="admin-verdict-bar hidden">\
+            <div style="font-size: 13.5px; font-weight: 700; color: var(--theme-purple); display: flex; align-items: center; gap: 6px;">\
+              <span class="material-icons" style="font-size: 18px;">verified_user</span>\
+              <span>\uc0\u44288 \u47532 \u51088  \u50613 \u50577  \u44160 \u49688 : \u51060  \u48516 \u49437  \u44208 \u44284 \u44032  \u44221 \u45224  \u48169 \u50616  \u48156 \u54868 \u50752  \u51068 \u52824 \u54633 \u45768 \u44620 ?</span>\
+            </div>\
+            <div style="display: flex; gap: 8px;">\
+              <button type="button" class="btn btn-approve btn-sm" onclick="approveCurrentAnalysis()">\
+                <span class="material-icons" style="font-size: 16px;">check_circle</span> \uc0\u51221 \u54869 \u54632  (\u44160 \u51613  \u45936 \u51060 \u53552  \u46321 \u47197 )\
+              </button>\
+              <button type="button" class="btn btn-needs-edit btn-sm" onclick="sendCurrentAnalysisToEditor()">\
+                <span class="material-icons" style="font-size: 16px;">edit_note</span> \uc0\u49688 \u51221  \u54596 \u50836  (\u45936 \u51060 \u53552  \u44288 \u47532 \u47196  \u51060 \u46041 )\
+              </button>\
+            </div>\
+          </div>\
+          \
+          <div id="resApChips" class="ap-chips hidden"></div>\
+          <div id="resPitchCurveContainer"></div>\
+          <div id="resDesc" style="font-size: 14.5px; color: var(--text-primary); margin-top: 12px; background: var(--surface-sub); padding: 15px; border-radius: 10px; border: 1px solid var(--border-color);"></div>\
+\
+          <!-- \uc0\u49324 \u50857 \u51088  \u50976 \u51032 \u49324 \u54637  \u50504 \u45236  \u47928 \u44396  -->\
+          <div class="disclaimer-notice">\
+            <span class="material-icons" style="font-size: 16px; color: var(--warn-amber); margin-top: 1px;">warning_amber</span>\
+            <div>\
+              \uc0\u48376  \u51020 \u49457  \u48143  \u49457 \u51312 (H/M/L) \u48516 \u49437  \u44208 \u44284 \u45716  AI \u51020 \u49457  \u54633 \u49457 \u51012  \u44592 \u48152 \u51004 \u47196  \u51228 \u44277 \u46104 \u48064 \u47196  <strong>\u49892 \u51228  \u44221 \u45224  \u48169 \u50616  \u54868 \u51088 \u51032  \u48156 \u54868 \u50752  \u52264 \u51060 \u44032  \u51080 \u51012  \u49688  \u51080 \u49845 \u45768 \u45796 .</strong> \u54617 \u49845  \u48143  \u50672 \u52636  \u49884  \u52280 \u44256  \u51088 \u47308 \u47196  \u54876 \u50857 \u54644  \u51452 \u49464 \u50836 .\
+            </div>\
+          </div>\
+        </div>\
+      </div>\
+\
+      <div id="notFoundArea" class="reject-box hidden">\
+        <span class="material-icons" style="font-size: 22px; margin-top: 2px;">info</span>\
+        <div id="notFoundMsg" style="font-size: 14px; font-weight: 500; line-height: 1.55;"></div>\
+      </div>\
+    </div>\
+\
+    <!-- \uc0\u54868 \u47732  2: \u48513 \u47560 \u53356  \u48372 \u44288 \u54632  -->\
+    <div id="viewBookmark" class="card hidden">\
+      <div class="card-title"><span class="material-icons" style="color: var(--theme-pink);">bookmarks</span> \uc0\u45236 \u44032  \u48513 \u47560 \u53356 \u54620  \u47928 \u51109 </div>\
+      <div id="bookmarkList"></div>\
+    </div>\
+\
+    <!-- \uc0\u54868 \u47732  3: \u49324 \u50857 \u51088  \u47928 \u51032  / \u50724 \u47448  \u51228 \u48372  -->\
+    <div id="viewInquiry" class="card hidden">\
+      <div class="card-title"><span class="material-icons" style="color: var(--theme-purple);">support_agent</span> \uc0\u44288 \u47532 \u51088 \u50640 \u44172  \u47928 \u51032  \u48143  \u50613 \u50577  \u50724 \u47448  \u51228 \u48372 \u54616 \u44592 </div>\
+      <div class="input-group">\
+        <label>\uc0\u47928 \u51032  / \u51228 \u48372  \u50976 \u54805 </label>\
+        <select id="inquiryCategory" class="m-select">\
+          <option value="\uc0\u50613 \u50577 /\u54644 \u49444  \u50724 \u47448  \u51228 \u48372 ">\u50613 \u50577  / \u54644 \u49444  \u50724 \u47448  \u51228 \u48372 </option>\
+          <option value="\uc0\u49888 \u44508  \u45824 \u49324  \u54644 \u49444  \u46321 \u47197  \u50836 \u52397 ">\u49888 \u44508  \u48169 \u50616  \u45824 \u49324  \u54644 \u49444  \u46321 \u47197  \u50836 \u52397 </option>\
+          <option value="\uc0\u44592 \u45733  \u47928 \u51032  \u48143  \u44148 \u51032 ">\u44592 \u45733  \u47928 \u51032  \u48143  \u44060 \u49440  \u44148 \u51032 </option>\
+        </select>\
+      </div>\
+      <div class="input-group">\
+        <label>\uc0\u44288 \u47144  \u45824 \u49324  (\u49440 \u53469  \u49324 \u54637 )</label>\
+        <input type="text" id="inquirySentence" class="m-input" placeholder="\uc0\u50696 : \u51060 \u44144  \u50620 \u47560 \u44256 ">\
+      </div>\
+      <div class="input-group">\
+        <label>\uc0\u49345 \u49464  \u45236 \u50857  (\u52572 \u45824  500\u51088 )</label>\
+        <textarea id="inquiryContent" class="m-textarea" rows="4" placeholder="\uc0\u50696 : '\u51060 \u44144  \u50620 \u47560 \u44256 ' \u47928 \u51109 \u50640  \u45824 \u54620  \u49345 \u49464  \u50613 \u50577  \u54644 \u49444 \u51012  \u52628 \u44032 \u54644  \u51452 \u49464 \u50836 !"></textarea>\
+      </div>\
+      <button class="btn btn-primary" onclick="handleSubmitInquiry()">\
+        <span class="material-icons" style="font-size: 18px;">send</span> \uc0\u44288 \u47532 \u51088 \u50640 \u44172  \u48372 \u45236 \u44592 \
+      </button>\
+    </div>\
+\
+    <!-- \uc0\u54868 \u47732  4: \u54644 \u49444 \'b7\u45936 \u51060 \u53552  \u44288 \u47532  (\u44288 \u47532 \u51088  \u51204 \u50857 ) -->\
+    <div id="viewAdminData" class="hidden">\
+      <div class="card" id="adminFormCard">\
+        <div class="card-title" style="justify-content: space-between;">\
+          <div style="display: flex; align-items: center; gap: 8px;">\
+            <span class="material-icons" style="color: var(--theme-pink);">tune</span>\
+            <span id="adminFormTitle">\uc0\u44288 \u47532 \u51088  \u44160 \u51613  \u45936 \u51060 \u53552  \u46321 \u47197  \u48143  \u49457 \u51312  \u48660 \u47197  \u49688 \u51221 </span>\
+          </div>\
+          <button type="button" class="btn btn-outlined btn-sm hidden" id="cancelEditBtn" onclick="resetAdminForm()">\uc0\u49888 \u44508  \u46321 \u47197  \u47784 \u46300 \u47196  \u51204 \u54872 </button>\
+        </div>\
+        <div class="input-group">\
+          <label>1. \uc0\u48169 \u50616  \u45824 \u49324  (\u54596 \u49688 )</label>\
+          <input type="text" id="adminSentence" class="m-input" placeholder="\uc0\u50696 : \u48165  \u47943 \u45208 " oninput="syncAdminToneEditor()">\
+        </div>\
+        <div class="input-group">\
+          <label>2. \uc0\u51020 \u51208 \u48324  \u49457 \u51312  \u48660 \u47197  \u49444 \u51221  (H: \u44256 \u51312  \'b7 M: \u51473 \u51312  \'b7 L: \u51200 \u51312 )</label>\
+          <div class="tone-editor-box">\
+            <div id="adminToneEditorGrid" class="tone-editor-grid">\
+              <div style="font-size: 13px; color: var(--text-secondary); padding: 10px 0;">\uc0\u50948  \u51077 \u47141 \u52285 \u50640  \u45824 \u49324 \u47484  \u51077 \u47141 \u54616 \u47732  \u51020 \u51208 \u48324  H/M/L \u49440 \u53469  \u48260 \u53948 \u51060  \u45208 \u53440 \u45225 \u45768 \u45796 .</div>\
+            </div>\
+          </div>\
+        </div>\
+        <div class="input-group">\
+          <label>3. AP \uc0\u44053 \u49464 \u44396  \u47560 \u53433  (\u48708 \u50892 \u46160 \u47732  \u50948  \u51020 \u51208  \u49457 \u51312 \u50640 \u49436  \u51088 \u46041  \u49373 \u49457 \u46121 \u45768 \u45796 )</label>\
+          <input type="text" id="adminAp" class="m-input" placeholder="\uc0\u50696 : H - L H">\
+        </div>\
+        <div class="input-group">\
+          <label>4. \uc0\u50613 \u50577  \u49345 \u49464  \u54644 \u49444  (\u54596 \u49688 )</label>\
+          <textarea id="adminDesc" class="m-textarea" rows="3" placeholder="\uc0\u50696 : \u52395  \u51020 \u51208 (\u48165 )\u51012  \u45458 \u44256  \u44053 \u54616 \u44172  \u48156 \u51020 \u54616 \u44256 , \u46244 \u51060 \u50612  \u45230 \u50500 \u51276 \u45796 \u44032  \u45149 \u51012  \u49332 \u51677  \u50732 \u47532 \u45716  \u51032 \u47928 \u54805  \u50613 \u50577 \u51077 \u45768 \u45796 ."></textarea>\
+        </div>\
+        <button class="btn btn-primary" onclick="registerDialectData()">\
+          <span class="material-icons" style="font-size: 18px;">verified</span> \uc0\u44160 \u51613  \u45936 \u51060 \u53552 \u47196  \u51200 \u51109 \u54616 \u44592 \
+        </button>\
+      </div>\
+\
+      <div class="card">\
+        <div class="card-title"><span class="material-icons" style="color: var(--theme-purple);">storage</span> \uc0\u46321 \u47197 \u46108  \u44288 \u47532 \u51088  \u44160 \u51613  \u45936 \u51060 \u53552 \u48288 \u51060 \u49828 </div>\
+        <div id="adminDataList"></div>\
+      </div>\
+    </div>\
+\
+    <!-- \uc0\u54868 \u47732  5: \u51228 \u48372  \u54869 \u51064  (\u44288 \u47532 \u51088  \u51204 \u50857 ) -->\
+    <div id="viewAdminInq" class="card hidden">\
+      <div class="card-title" style="justify-content: space-between;">\
+        <div style="display: flex; align-items: center; gap: 8px;">\
+          <span class="material-icons" style="color: var(--theme-pink);">mark_email_unread</span>\
+          <span>\uc0\u51217 \u49688 \u46108  \u47928 \u51032  \u48143  \u50724 \u47448  \u51228 \u48372  \u45236 \u50669 </span>\
+        </div>\
+        <button class="btn btn-outlined btn-sm" onclick="loadAdminInquiries()">\
+          <span class="material-icons" style="font-size: 16px;">refresh</span> \uc0\u49352 \u47196 \u44256 \u52840 \
+        </button>\
+      </div>\
+      <div id="adminInquiryList"></div>\
+    </div>\
+  </div>\
+\
+  <script>\
+    // =========================================================\
+    // [\uc0\u49444 \u51221 ] Typecast \u53412  & \u48652 \u46972 \u50864 \u51200  \u47196 \u52972 /\u49464 \u49496  \u49828 \u53664 \u47532 \u51648  \u52488 \u44592 \u54868 \
+    // =========================================================\
+    const TYPECAST_API_KEY = "__pltEhoLcn3tVChUubtbFYMjYKRHy9L3qk2SpRUqNPyy";\
+    const GYEONGSANG_VOICE_ID = "tc_5feb2085cca1a479e73bac37";\
+    const SESSION_GEMINI_KEY = "saturiQ_gemini_api_key";\
+\
+    const DEFAULT_DIALECT_DATA = [\
+      \{\
+        sentence: '\uc0\u48165  \u47943 \u45208 ',\
+        ap: 'H - L H',\
+        desc: '\uc0\u52395  \u51020 \u51208 ("\u48165 ")\u51012  \u45458 \u44256  \u44053 \u54616 \u44172  \u48156 \u51020 \u54616 \u44256 , \u46244 \u51060 \u50612  \u45230 \u50500 \u51276 \u45796 \u44032  \u47928 \u47568 ("\u45208 ")\u50640 \u49436  \u45149 \u51012  \u49332 \u51677  \u50732 \u47532 \u45716  \u54032 \u51221 \u51032 \u47928 \u54805  \u50613 \u50577 \u51077 \u45768 \u45796 .',\
+        tones: ['H', 'L', 'H'],\
+        date: '\uc0\u44592 \u48376  \u44160 \u51613  \u45936 \u51060 \u53552 '\
+      \},\
+      \{\
+        sentence: '\uc0\u45768  \u50612 \u45936  \u44032 \u45432 ',\
+        ap: 'L - H L - L H',\
+        desc: '\uc0\u51032 \u47928 \u49324 ("\u50612 \u45936 ")\u44032  \u54252 \u54632 \u46108  \u49444 \u47749 \u51032 \u47928 \u47928 \u51004 \u47196 , "\u50612 \u45936 "\u50640 \u49436  \u44256 \u51312 (H)\u47484  \u54805 \u49457 \u54616 \u44256  \u47928 \u47568  \u50612 \u48120 ("-\u45432 ")\u45716  \u45230 \u44172  \u46504 \u50612 \u51648 \u47728  \u47560 \u47924 \u47532 \u46121 \u45768 \u45796 .',\
+        tones: ['L', 'H', 'L', 'L', 'H'],\
+        date: '\uc0\u44592 \u48376  \u44160 \u51613  \u45936 \u51060 \u53552 '\
+      \},\
+      \{\
+        sentence: '\uc0\u45800 \u46356  \u54644 \u46972 ',\
+        ap: 'H L - L L',\
+        desc: '"\uc0\u45800 "\u50640  \u44053 \u54620  \u44256 \u51312  \u50501 \u49468 \u53944 (H)\u47484  \u46160 \u44256  \u45208 \u47672 \u51648  \u51020 \u51208 \u51008  \u45230 \u44172 (L) \u46504 \u50612 \u46888 \u47140  \u45800 \u54840 \u54620  \u47749 \u47161 \u51032  \u50612 \u44048 \u51012  \u54364 \u54788 \u54633 \u45768 \u45796 .',\
+        tones: ['H', 'L', 'L', 'L'],\
+        date: '\uc0\u44592 \u48376  \u44160 \u51613  \u45936 \u51060 \u53552 '\
+      \}\
+    ];\
+\
+    function initLocalDB() \{\
+      if (!localStorage.getItem('saturiQ_users')) \{\
+        localStorage.setItem('saturiQ_users', JSON.stringify([\{ id: 'admin', pw: '1234', role: 'ADMIN' \}]));\
+      \}\
+      if (!localStorage.getItem('saturiQ_dialectData')) \{\
+        localStorage.setItem('saturiQ_dialectData', JSON.stringify(DEFAULT_DIALECT_DATA));\
+      \}\
+      if (!localStorage.getItem('saturiQ_bookmarks')) \{\
+        localStorage.setItem('saturiQ_bookmarks', JSON.stringify([]));\
+      \}\
+      if (!localStorage.getItem('saturiQ_inquiries')) \{\
+        localStorage.setItem('saturiQ_inquiries', JSON.stringify([]));\
+      \}\
+    \}\
+    initLocalDB();\
+\
+    let currentUser = null;\
+    let isRegisterMode = false;\
+    let currentAnalyzedItem = null;\
+    let currentAudioObj = null;\
+    let currentSyllableTimings = [];\
+    let syncAnimationId = null;\
+    let adminEditingTones = [];\
+\
+    // =========================================================\
+    // Gemini API \uc0\u53412  \u44288 \u47532  (sessionStorage \u51076 \u49884  \u51200 \u51109 )\
+    // =========================================================\
+    function getGeminiKey() \{\
+      return sessionStorage.getItem(SESSION_GEMINI_KEY) || '';\
+    \}\
+\
+    function saveGeminiKey() \{\
+      const val = document.getElementById('geminiKeyInput').value.trim();\
+      if (val) \{\
+        sessionStorage.setItem(SESSION_GEMINI_KEY, val);\
+        showToast('Gemini API \uc0\u53412 \u44032  \u54788 \u51116  \u48652 \u46972 \u50864 \u51200  \u53485 \u50640  \u51076 \u49884  \u51200 \u51109 \u46104 \u50632 \u49845 \u45768 \u45796 .');\
+      \} else \{\
+        sessionStorage.removeItem(SESSION_GEMINI_KEY);\
+        showToast('Gemini API \uc0\u53412 \u44032  \u49325 \u51228 \u46104 \u50632 \u49845 \u45768 \u45796 .');\
+      \}\
+      updateGeminiKeyUI();\
+    \}\
+\
+    function toggleKeyVisibility() \{\
+      const inp = document.getElementById('geminiKeyInput');\
+      const icon = document.getElementById('keyEyeIcon');\
+      if (inp.type === 'password') \{\
+        inp.type = 'text';\
+        icon.textContent = 'visibility_off';\
+      \} else \{\
+        inp.type = 'password';\
+        icon.textContent = 'visibility';\
+      \}\
+    \}\
+\
+    function updateGeminiKeyUI() \{\
+      const key = getGeminiKey();\
+      document.getElementById('geminiKeyInput').value = key;\
+      const banner = document.getElementById('apiKeyMissingBanner');\
+      if (key) banner.classList.add('hidden');\
+      else banner.classList.remove('hidden');\
+    \}\
+    updateGeminiKeyUI();\
+\
+    // =========================================================\
+    // \uc0\u45796 \u53356 \u47784 \u46300 \
+    // =========================================================\
+    function initTheme() \{\
+      if (localStorage.getItem('saturiQ_theme') === 'dark') \{\
+        document.body.classList.add('dark-mode');\
+        document.getElementById('darkModeIcon').textContent = 'light_mode';\
+        document.getElementById('darkModeText').textContent = '\uc0\u46972 \u51060 \u53944 \u47784 \u46300 ';\
+      \}\
+    \}\
+    function toggleDarkMode() \{\
+      const isDark = document.body.classList.toggle('dark-mode');\
+      localStorage.setItem('saturiQ_theme', isDark ? 'dark' : 'light');\
+      document.getElementById('darkModeIcon').textContent = isDark ? 'light_mode' : 'dark_mode';\
+      document.getElementById('darkModeText').textContent = isDark ? '\uc0\u46972 \u51060 \u53944 \u47784 \u46300 ' : '\u45796 \u53356 \u47784 \u46300 ';\
+    \}\
+    initTheme();\
+\
+    function showLoader(show) \{\
+      document.getElementById('loader').style.display = show ? 'flex' : 'none';\
+    \}\
+\
+    function showToast(msg) \{\
+      const sb = document.getElementById('snackbar');\
+      sb.textContent = msg;\
+      sb.className = 'show';\
+      setTimeout(() => \{ sb.className = sb.className.replace('show', ''); \}, 3000);\
+    \}\
+\
+    // =========================================================\
+    // Gemini API \uc0\u51649 \u51217  \u54840 \u52636  (\u49436 \u48652 \u53581 \u49828 \u53944 /\u44292 \u54840  \u51648 \u47928  -> Typecast \u47589 \u46973  \u48320 \u54872 )\
+    // =========================================================\
+    async function buildProsodyContextWithGemini(sentence, subtext) \{\
+      const defaultProsody = \{ ttsText: sentence, previousText: '', emotionType: 'preset', emotionPreset: 'normal', contextNote: '' \};\
+      const cleanSubtext = String(subtext || '').trim();\
+      const apiKey = getGeminiKey();\
+      if (!cleanSubtext || !apiKey) return defaultProsody;\
+\
+      const prompt = [\
+        '\uc0\u45320 \u45716  \u44221 \u45224  \u48169 \u50616  \u51020 \u49457  \u54633 \u49457 \u51012  \u46037 \u45716  \u45824 \u48376  \u50868 \u50984  \u46356 \u47113 \u53552 \u45796 .',\
+        '\uc0\u49324 \u50857 \u51088 \u44032  \u51077 \u47141 \u54620  [\u45824 \u49324 ]\u50752  [\u49345 \u54889 /\u44292 \u54840  \u51648 \u47928 ]\u51012  \u48516 \u49437 \u54616 \u50668  Typecast TTS API(ssfm-v31)\u50640  \u51204 \u45804 \u54624  \u52572 \u51201 \u51032  \u47589 \u46973  \u54028 \u46972 \u48120 \u53552 \u47484  JSON\u51004 \u47196  \u48152 \u54872 \u54644 \u46972 .',\
+        '',\
+        '[\uc0\u51077 \u47141 ]',\
+        '- \uc0\u45824 \u49324 : "' + sentence + '"',\
+        '- \uc0\u49345 \u54889 /\u44292 \u54840  \u51648 \u47928 : "' + cleanSubtext + '"',\
+        '',\
+        '[\uc0\u51089 \u49457  \u44508 \u52825 ]',\
+        '1. previousText: Typecast\uc0\u44032  \u45824 \u49324 \u47484  \u51069 \u44592  \u51649 \u51204 \u51032  \u49345 \u54889 \u44284  \u50612 \u55064  \u49457 \u51312 \u47484  \u54028 \u50501 \u54624  \u49688  \u51080 \u46020 \u47197  \u45824 \u49324  \u48148 \u47196  \u50526 \u50640  \u50732  \u48277 \u54620  \u51088 \u50672 \u49828 \u47084 \u50868  \u44221 \u45224  \u48169 \u50616  \u49440 \u54665  \u45824 \u49324  1\u47928 \u51109 \u51012  \u51089 \u49457 \u54644 \u46972 .',\
+        '2. emotionType: \uc0\u44396 \u52404 \u51201  \u44048 \u51221 \u51060  \u46300 \u47084 \u45208 \u47732  "preset", \u48373 \u54633 \u51201  \u49345 \u54889 \u51060 \u47732  "smart"\u47484  \u49440 \u53469 \u54644 \u46972 .',\
+        '3. emotionPreset: emotionType\uc0\u51060  "preset"\u51068  \u46412  "normal", "happy", "sad", "angry", "whisper", "toneup", "tonedown" \u51473  \u54616 \u45208 \u47484  \u44264 \u46972 \u46972 .',\
+        '4. ttsText: \uc0\u45824 \u49324 \u51032  \u50896 \u47000  \u45800 \u50612 \u50752  \u51020 \u51208  \u49688 \u47484  \u50976 \u51648 \u54616 \u46104 , \u47928 \u51109 \u48512 \u54840 (?, !, ..., \u49788 \u54364 )\u47564  \u51088 \u50672 \u49828 \u47101 \u44172  \u45796 \u46316 \u50612 \u46972 .',\
+        '5. contextNote: \uc0\u51060  \u49345 \u54889  \u51648 \u47928 \u51060  \u44221 \u45224  \u48169 \u50616  \u50613 \u50577 \u44284  \u49457 \u51312  \u49892 \u54788 \u50640  \u50612 \u46523 \u44172  \u48152 \u50689 \u46104 \u50632 \u45716 \u51648  1\u47928 \u51109 \u51004 \u47196  \u49444 \u47749 \u54644 \u46972 .',\
+        '',\
+        '\uc0\u49692 \u49688  JSON\u51004 \u47196 \u47564  \u51025 \u45813 : \{"ttsText":"...","previousText":"...","emotionType":"...","emotionPreset":"...","contextNote":"..."\}'\
+      ].join('\\n');\
+\
+      try \{\
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$\{encodeURIComponent(apiKey)\}`;\
+        const res = await fetch(url, \{\
+          method: 'POST',\
+          headers: \{ 'Content-Type': 'application/json' \},\
+          body: JSON.stringify(\{\
+            contents: [\{ role: 'user', parts: [\{ text: prompt \}] \}],\
+            generationConfig: \{ temperature: 0.2, responseMimeType: 'application/json' \}\
+          \})\
+        \});\
+        if (!res.ok) return defaultProsody;\
+        const json = await res.json();\
+        const rawText = json.candidates?.[0]?.content?.parts?.[0]?.text || '\{\}';\
+        const parsed = JSON.parse(rawText);\
+        const allowedPresets = ['normal', 'happy', 'sad', 'angry', 'whisper', 'toneup', 'tonedown'];\
+        return \{\
+          ttsText: String(parsed.ttsText || sentence).trim(),\
+          previousText: String(parsed.previousText || '').trim(),\
+          emotionType: parsed.emotionType === 'smart' ? 'smart' : 'preset',\
+          emotionPreset: allowedPresets.includes(parsed.emotionPreset) ? parsed.emotionPreset : 'normal',\
+          contextNote: String(parsed.contextNote || '').trim()\
+        \};\
+      \} catch (e) \{\
+        return defaultProsody;\
+      \}\
+    \}\
+\
+    // =========================================================\
+    // Typecast TTS API \uc0\u51649 \u51217  \u54840 \u52636 \
+    // =========================================================\
+    async function fetchTypecastAudioBuffer(text, prosody) \{\
+      const ttsUrl = 'https://api.typecast.ai/v1/text-to-speech';\
+      const p = prosody || \{ ttsText: text, previousText: '', emotionType: 'preset', emotionPreset: 'normal' \};\
+\
+      const buildPayload = (modelName) => \{\
+        const promptObj = (p.emotionType === 'smart')\
+          ? \{ emotion_type: 'smart' \}\
+          : \{ emotion_type: 'preset', emotion_preset: p.emotionPreset || 'normal' \};\
+        if (p.previousText) promptObj.previous_text = p.previousText;\
+\
+        return \{\
+          voice_id: GYEONGSANG_VOICE_ID,\
+          text: p.ttsText || text,\
+          model: modelName,\
+          language: 'kor',\
+          prompt: promptObj,\
+          output: \{ audio_format: 'mp3', audio_tempo: 0.95 \},\
+          seed: 42\
+        \};\
+      \};\
+\
+      let response = await fetch(ttsUrl, \{\
+        method: 'POST',\
+        headers: \{ 'Content-Type': 'application/json', 'X-API-KEY': TYPECAST_API_KEY \},\
+        body: JSON.stringify(buildPayload('ssfm-v31'))\
+      \});\
+\
+      if (response.status === 400 || response.status === 422) \{\
+        response = await fetch(ttsUrl, \{\
+          method: 'POST',\
+          headers: \{ 'Content-Type': 'application/json', 'X-API-KEY': TYPECAST_API_KEY \},\
+          body: JSON.stringify(buildPayload('ssfm-v30'))\
+        \});\
+      \}\
+\
+      if (!response.ok) \{\
+        const errText = await response.text();\
+        throw new Error(`HTTP $\{response.status\}: $\{errText\}`);\
+      \}\
+      return await response.arrayBuffer();\
+    \}\
+\
+    // =========================================================\
+    // \uc0\u51020 \u51208 \u48324  3\u45800  \u51020 \u51221  \u48660 \u47197  \u49373 \u49457  & \u51116 \u49373  \u46041 \u44592 \u54868 \
+    // =========================================================\
+    async function buildSyllableBlocks(arrayBuffer, sentence, verifiedTones) \{\
+      const container = document.getElementById('resPitchCurveContainer');\
+      const cleanChars = sentence.replace(/[\\?\\!\\.\\,~]/g, '');\
+      const tokens = [];\
+      for (let i = 0; i < cleanChars.length; i++) \{\
+        const ch = cleanChars[i];\
+        if (ch === ' ') \{\
+          if (tokens.length > 0 && tokens[tokens.length - 1].type !== 'space') tokens.push(\{ type: 'space' \});\
+        \} else \{\
+          tokens.push(\{ type: 'char', char: ch, syllableIdx: tokens.filter(t => t.type === 'char').length \});\
+        \}\
+      \}\
+\
+      const syllableCount = tokens.filter(t => t.type === 'char').length;\
+      if (syllableCount === 0) \{ container.innerHTML = ''; return []; \}\
+\
+      try \{\
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;\
+        const audioCtx = new AudioCtx();\
+        const audioBuffer = await audioCtx.decodeAudioData(arrayBuffer.slice(0));\
+        const rawData = audioBuffer.getChannelData(0);\
+        const sampleRate = audioBuffer.sampleRate;\
+\
+        let startIdx = 0, endIdx = rawData.length - 1;\
+        while (startIdx < endIdx && Math.abs(rawData[startIdx]) < 0.015) startIdx++;\
+        while (endIdx > startIdx && Math.abs(rawData[endIdx]) < 0.015) endIdx--;\
+\
+        const speechStartSec = Math.max(0, (startIdx - 300) / sampleRate);\
+        const speechEndSec = Math.min(audioBuffer.duration, (endIdx + 300) / sampleRate);\
+        const speechDuration = Math.max(0.1, speechEndSec - speechStartSec);\
+\
+        const frameSize = Math.floor(sampleRate * 0.03);\
+        const hopSize = Math.floor(sampleRate * 0.015);\
+        const frames = [];\
+        for (let i = Math.max(0, startIdx - 300); i + frameSize < Math.min(rawData.length, endIdx + 300); i += hopSize) \{\
+          frames.push(\{ time: i / sampleRate, freq: detectPitchAutocorrelation(rawData.subarray(i, i + frameSize), sampleRate) \});\
+        \}\
+        await audioCtx.close();\
+\
+        currentSyllableTimings = [];\
+        const syllableAvgHz = [];\
+        for (let s = 0; s < syllableCount; s++) \{\
+          const segStart = speechStartSec + (s / syllableCount) * speechDuration;\
+          const segEnd = speechStartSec + ((s + 1) / syllableCount) * speechDuration;\
+          currentSyllableTimings.push(\{ start: segStart, end: segEnd \});\
+\
+          const segFreqs = frames.filter(f => f.time >= segStart && f.time < segEnd && f.freq !== null).map(f => f.freq);\
+          if (segFreqs.length > 0) \{\
+            segFreqs.sort((a, b) => a - b);\
+            syllableAvgHz.push(segFreqs[Math.floor(segFreqs.length / 2)]);\
+          \} else \{\
+            syllableAvgHz.push(null);\
+          \}\
+        \}\
+\
+        let finalTones = [];\
+        if (Array.isArray(verifiedTones) && verifiedTones.length === syllableCount) \{\
+          finalTones = verifiedTones.slice();\
+        \} else \{\
+          const validHz = syllableAvgHz.filter(v => v !== null);\
+          const minHz = validHz.length > 0 ? Math.min(...validHz) : 120;\
+          const maxHz = validHz.length > 0 ? Math.max(...validHz) : 220;\
+          const span = Math.max(15, maxHz - minHz);\
+          finalTones = syllableAvgHz.map((hz, idx) => \{\
+            if (hz === null) hz = (idx > 0 ? syllableAvgHz[idx - 1] : null) || (minHz + span * 0.5);\
+            const ratio = (hz - minHz) / span;\
+            return ratio >= 0.62 ? 'H' : (ratio >= 0.30 ? 'M' : 'L');\
+          \});\
+        \}\
+\
+        let trackHTML = '';\
+        tokens.forEach(tok => \{\
+          if (tok.type === 'space') \{\
+            trackHTML += `<div class="word-gap"></div>`;\
+          \} else \{\
+            const tone = finalTones[tok.syllableIdx] || 'M';\
+            const toneLabel = (tone === 'H') ? '\uc0\u44256 (H)' : (tone === 'M' ? '\u51473 (M)' : '\u51200 (L)');\
+            trackHTML += `\
+              <div class="syllable-step-col" id="sylCol_$\{tok.syllableIdx\}">\
+                <div class="bar-stage"><div class="tone-bar tone-$\{tone\}"><span>$\{toneLabel\}</span></div></div>\
+                <div class="syllable-label">$\{tok.char\}</div>\
+              </div>\
+            `;\
+          \}\
+        \});\
+\
+        container.innerHTML = `\
+          <div class="pitch-block-card">\
+            <div class="pitch-block-header">\
+              <span>\uc0\u55356 \u57273  \u51020 \u51208 \u48324  \u49457 \u51312  \u45458 \u45230 \u51060  \u44032 \u51060 \u46300  (\u51116 \u49373  \u49884  \u48156 \u51020  \u50948 \u52824 \u44032  \u44053 \u51312 \u46121 \u45768 \u45796 )</span>\
+              <div class="pitch-legend">\
+                <span class="legend-item"><i class="legend-dot" style="background:#ec407a;"></i>\uc0\u44256 \u51312 (H)</span>\
+                <span class="legend-item"><i class="legend-dot" style="background:#8e24aa;"></i>\uc0\u51473 \u51312 (M)</span>\
+                <span class="legend-item"><i class="legend-dot" style="background:#607d8b;"></i>\uc0\u51200 \u51312 (L)</span>\
+              </div>\
+            </div>\
+            <div class="syllable-track">$\{trackHTML\}</div>\
+          </div>\
+        `;\
+        return finalTones;\
+      \} catch (e) \{\
+        container.innerHTML = '';\
+        return [];\
+      \}\
+    \}\
+\
+    function detectPitchAutocorrelation(buf, sampleRate) \{\
+      let rms = 0;\
+      for (let i = 0; i < buf.length; i++) rms += buf[i] * buf[i];\
+      if (Math.sqrt(rms / buf.length) < 0.018) return null;\
+\
+      const minLag = Math.floor(sampleRate / 380);\
+      const maxLag = Math.floor(sampleRate / 75);\
+      let bestOffset = -1, bestCorrelation = 0;\
+      for (let lag = minLag; lag <= maxLag && lag < buf.length; lag++) \{\
+        let corr = 0, norm1 = 0, norm2 = 0;\
+        for (let i = 0; i < buf.length - lag; i++) \{\
+          corr += buf[i] * buf[i + lag];\
+          norm1 += buf[i] * buf[i];\
+          norm2 += buf[i + lag] * buf[i + lag];\
+        \}\
+        const denom = Math.sqrt(norm1 * norm2);\
+        const normalizedCorr = denom > 0 ? (corr / denom) : 0;\
+        if (normalizedCorr > bestCorrelation) \{ bestCorrelation = normalizedCorr; bestOffset = lag; \}\
+      \}\
+      return (bestCorrelation > 0.65 && bestOffset > 0) ? sampleRate / bestOffset : null;\
+    \}\
+\
+    function clearSyllableHighlights() \{\
+      document.querySelectorAll('.syllable-step-col').forEach(el => el.classList.remove('is-speaking'));\
+    \}\
+\
+    function startAudioHighlightLoop(audioEl) \{\
+      if (syncAnimationId) cancelAnimationFrame(syncAnimationId);\
+      const updateHighlight = () => \{\
+        if (!audioEl || audioEl.paused || audioEl.ended) \{ clearSyllableHighlights(); return; \}\
+        const nowSec = audioEl.currentTime;\
+        let activeIdx = -1;\
+        for (let i = 0; i < currentSyllableTimings.length; i++) \{\
+          if (nowSec >= currentSyllableTimings[i].start && nowSec <= currentSyllableTimings[i].end + 0.04) \{ activeIdx = i; break; \}\
+        \}\
+        document.querySelectorAll('.syllable-step-col').forEach((el, idx) => \{\
+          if (idx === activeIdx) el.classList.add('is-speaking');\
+          else el.classList.remove('is-speaking');\
+        \});\
+        syncAnimationId = requestAnimationFrame(updateHighlight);\
+      \};\
+      syncAnimationId = requestAnimationFrame(updateHighlight);\
+    \}\
+\
+    function playSyncedAudio(rate = 1.0) \{\
+      if (!currentAnalyzedItem || !currentAnalyzedItem.audioUrl) return;\
+      if (currentAudioObj) \{ currentAudioObj.pause(); currentAudioObj.currentTime = 0; \}\
+      clearSyllableHighlights();\
+      currentAudioObj = new Audio(currentAnalyzedItem.audioUrl);\
+      currentAudioObj.playbackRate = rate;\
+      currentAudioObj.onplay = () => startAudioHighlightLoop(currentAudioObj);\
+      currentAudioObj.onended = () => clearSyllableHighlights();\
+      currentAudioObj.play().catch(() => \{\});\
+    \}\
+\
+    // =========================================================\
+    // \uc0\u47196 \u44536 \u51064  / \u54924 \u50896 \u44032 \u51077  (localStorage \u44592 \u48152 )\
+    // =========================================================\
+    function toggleAuthMode() \{\
+      isRegisterMode = !isRegisterMode;\
+      document.getElementById('authTitle').textContent = isRegisterMode ? '\uc0\u54924 \u50896 \u44032 \u51077 ' : '\u47196 \u44536 \u51064 ';\
+      document.getElementById('authSubmitBtn').textContent = isRegisterMode ? '\uc0\u44032 \u51077 \u54616 \u44592 ' : '\u47196 \u44536 \u51064 \u54616 \u44592 ';\
+      document.getElementById('toggleAuthModeBtn').textContent = isRegisterMode ? '\uc0\u51060 \u48120  \u44228 \u51221 \u51060  \u51080 \u51004 \u49888 \u44032 \u50836 ? \u47196 \u44536 \u51064 ' : '\u44228 \u51221 \u51060  \u50630 \u51004 \u49888 \u44032 \u50836 ? \u54924 \u50896 \u44032 \u51077 ';\
+    \}\
+\
+    function handleAuth() \{\
+      const id = document.getElementById('userIdInput').value.trim();\
+      const pw = document.getElementById('userPwInput').value.trim();\
+      if (!id || !pw) return showToast('\uc0\u50500 \u51060 \u46356 \u50752  \u48708 \u48128 \u48264 \u54840 \u47484  \u51077 \u47141 \u54644 \u51452 \u49464 \u50836 .');\
+\
+      const users = JSON.parse(localStorage.getItem('saturiQ_users') || '[]');\
+      if (isRegisterMode) \{\
+        if (users.some(u => u.id === id)) return showToast('\uc0\u51060 \u48120  \u51316 \u51116 \u54616 \u45716  \u50500 \u51060 \u46356 \u51077 \u45768 \u45796 .');\
+        users.push(\{ id, pw, role: 'USER' \});\
+        localStorage.setItem('saturiQ_users', JSON.stringify(users));\
+        showToast('\uc0\u54924 \u50896 \u44032 \u51077 \u51060  \u50756 \u47308 \u46104 \u50632 \u49845 \u45768 \u45796 . \u47196 \u44536 \u51064 \u54644 \u51452 \u49464 \u50836 .');\
+        toggleAuthMode();\
+        document.getElementById('userPwInput').value = '';\
+      \} else \{\
+        const found = users.find(u => u.id === id && u.pw === pw);\
+        if (!found) return showToast('\uc0\u50500 \u51060 \u46356  \u46608 \u45716  \u48708 \u48128 \u48264 \u54840 \u44032  \u51068 \u52824 \u54616 \u51648  \u50506 \u49845 \u45768 \u45796 .');\
+        currentUser = \{ id: found.id, role: found.role \};\
+        initMainScreen();\
+      \}\
+    \}\
+\
+    function initMainScreen() \{\
+      document.getElementById('authSection').classList.add('hidden');\
+      document.getElementById('mainSection').classList.remove('hidden');\
+      document.getElementById('headerUserArea').classList.remove('hidden');\
+      document.getElementById('displayUserId').textContent = currentUser.id;\
+\
+      const isAdmin = currentUser.role === 'ADMIN';\
+      document.getElementById('adminBadge').classList.toggle('hidden', !isAdmin);\
+      document.getElementById('tabBookmark').classList.toggle('hidden', isAdmin);\
+      document.getElementById('tabInquiry').classList.toggle('hidden', isAdmin);\
+      document.getElementById('tabAdminData').classList.toggle('hidden', !isAdmin);\
+      document.getElementById('tabAdminInq').classList.toggle('hidden', !isAdmin);\
+      document.getElementById('userResultActions').classList.toggle('hidden', isAdmin);\
+      document.getElementById('adminVerdictBar').classList.toggle('hidden', !isAdmin);\
+\
+      switchTab('search');\
+      showToast(`$\{currentUser.id\}\uc0\u45784  \u48152 \u44049 \u49845 \u45768 \u45796 !`);\
+    \}\
+\
+    function logout() \{\
+      currentUser = null;\
+      currentAnalyzedItem = null;\
+      if (currentAudioObj) \{ currentAudioObj.pause(); currentAudioObj = null; \}\
+      document.getElementById('mainSection').classList.add('hidden');\
+      document.getElementById('headerUserArea').classList.add('hidden');\
+      document.getElementById('authSection').classList.remove('hidden');\
+      showToast('\uc0\u47196 \u44536 \u50500 \u50883  \u46104 \u50632 \u49845 \u45768 \u45796 .');\
+    \}\
+\
+    function switchTab(tabName) \{\
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));\
+      ['viewSearch', 'viewBookmark', 'viewInquiry', 'viewAdminData', 'viewAdminInq'].forEach(id => document.getElementById(id).classList.add('hidden'));\
+\
+      if (tabName === 'search') \{ document.getElementById('tabSearch').classList.add('active'); document.getElementById('viewSearch').classList.remove('hidden'); \}\
+      else if (tabName === 'bookmark') \{ document.getElementById('tabBookmark').classList.add('active'); document.getElementById('viewBookmark').classList.remove('hidden'); loadBookmarks(); \}\
+      else if (tabName === 'inquiry') \{ document.getElementById('tabInquiry').classList.add('active'); document.getElementById('viewInquiry').classList.remove('hidden'); \}\
+      else if (tabName === 'adminData') \{ document.getElementById('tabAdminData').classList.add('active'); document.getElementById('viewAdminData').classList.remove('hidden'); loadAdminData(); \}\
+      else if (tabName === 'adminInq') \{ document.getElementById('tabAdminInq').classList.add('active'); document.getElementById('viewAdminInq').classList.remove('hidden'); loadAdminInquiries(); \}\
+    \}\
+\
+    // =========================================================\
+    // \uc0\u47928 \u54805  \u44508 \u52825  \u54644 \u49444  \u48143  \u51020 \u49457 \'b7\u50613 \u50577  \u48516 \u49437 \
+    // =========================================================\
+    function buildRuleBasedGuide(sentence) \{\
+      const s = sentence.replace(/[\\?\\!\\.\\,~]+$/g, '').trim();\
+      const isQ = /\\?$/.test(sentence);\
+      if (/(\uc0\u50612 \u45936 |\u50612 \u46356 |\u47672 \u44844 |\u47952 \u44844 |\u47672 \u46972 |\u45572 \u44256 |\u45572 \u44396 |\u50752 |\u50780 |\u50616 \u51228 |\u50620 \u47560 |\u50864 \u51684 |\u50612 \u46523 )/.test(s) && (isQ || /(\u45208 |\u45432 |\u44032 |\u44368 |\u45768 |\u45733 \u44368 )$/.test(s))) \{\
+        return '\uc0\u49444 \u47749 \u51032 \u47928 \u47928  \u50976 \u54805 \u51077 \u45768 \u45796 . \u51032 \u47928 \u49324  \u50612 \u51208 \u50640 \u49436  \u45458 \u51008  \u54588 \u52824 (H)\u44032  \u49892 \u54788 \u46108  \u46244  \u47928 \u47568  \u51032 \u47928  \u50612 \u48120 ("-\u45432 /-\u44256 ")\u47196  \u51060 \u50612 \u51648 \u47728  \u54616 \u44053 \u54616 \u45716  \u44221 \u45224  \u48169 \u50616  \u50613 \u50577 \u51077 \u45768 \u45796 .';\
+      \}\
+      if (isQ || /(\uc0\u45208 |\u45432 |\u44032 |\u44368 |\u45768 |\u45733 \u44368 )$/.test(s)) \{\
+        return '\uc0\u54032 \u51221 \u51032 \u47928 \u47928  \u50976 \u54805 \u51077 \u45768 \u45796 . \u44221 \u45224  \u48169 \u50616 \u50640 \u49436 \u45716  \u54364 \u51456 \u50612 \u50752  \u45804 \u47532  \u47928 \u47568  \u45149 \u51012  \u53356 \u44172  \u50732 \u47532 \u51648  \u50506 \u44256  \u49457 \u51312  \u44404 \u44257  \u54980  \u45230 \u44172  \u47560 \u47924 \u47532 \u46104 \u45716  \u44221 \u54693 \u51060  \u46748 \u47159 \u54633 \u45768 \u45796 .';\
+      \}\
+      if (/(\uc0\u54644 \u46972 |\u47924 \u46972 |\u44032 \u46972 |\u50724 \u45320 \u46972 |\u49296 \u46972 |\u44144 \u46972 |\u51116 \u51060 |\u51088 )$/.test(s)) \{\
+        return '\uc0\u47749 \u47161 \'b7\u52397 \u50976 \u54805  \u48156 \u54868 \u51077 \u45768 \u45796 . \u50612 \u44036 \u51032  \u49457 \u51312  \u44256 \u51312 \u44032  \u44053 \u54616 \u44172  \u49892 \u54788 \u46108  \u46244  \u47928 \u47568  \u50612 \u48120 ("-\u46972 /-\u51116 \u51060 ")\u44032  \u45230 \u44256  \u54217 \u53444 \u54616 \u44172  \u54616 \u44053 \u54633 \u45768 \u45796 .';\
+      \}\
+      return '\uc0\u54217 \u49436 (\u51652 \u49696 )\u54805  \u48156 \u54868 \u51077 \u45768 \u45796 . \u44033  \u50612 \u51208 \u51032  \u44256 \u50976  \u49457 \u51312 (\u44256 \u51312 \'b7\u51200 \u51312 )\u44032  \u50976 \u51648 \u46104 \u45796 \u44032  \u47928 \u51109  \u45149  \u50612 \u48120 \u50640 \u49436  \u44553 \u44201 \u55176  \u54616 \u44053 \u54616 \u47728  \u47560 \u47924 \u47532 \u46121 \u45768 \u45796 .';\
+    \}\
+\
+    async function searchSentence() \{\
+      const query = document.getElementById('searchInput').value.trim();\
+      const subtext = document.getElementById('subtextInput').value.trim();\
+      const resultArea = document.getElementById('searchResultArea');\
+      const notFoundArea = document.getElementById('notFoundArea');\
+\
+      if (!query) return showToast('\uc0\u48516 \u49437 \u54624  \u45824 \u49324 \u47484  \u51077 \u47141 \u54644 \u51452 \u49464 \u50836 .');\
+      if (query.length > 50 || !/[\uc0\u44032 -\u55203 ]/.test(query)) \{\
+        resultArea.classList.add('hidden');\
+        notFoundArea.classList.remove('hidden');\
+        document.getElementById('notFoundMsg').textContent = '\uc0\u50613 \u50577  \u48516 \u49437 \u51060  \u44032 \u45733 \u54620  50\u51088  \u51060 \u54616 \u51032  \u50756 \u49457 \u46108  \u54620 \u44397 \u50612  \u47928 \u51109 \u51012  \u51077 \u47141 \u54644  \u51452 \u49464 \u50836 .';\
+        return;\
+      \}\
+      if (subtext && !getGeminiKey()) \{\
+        showToast('\uc0\u49345 \u54889  \u51648 \u47928  \u48516 \u49437 \u51012  \u50948 \u54644  \u50864 \u52769  \u49345 \u45800 \u50640  Gemini API \u53412 \u47484  \u51077 \u47141 \u54644  \u51452 \u49464 \u50836 !');\
+        return;\
+      \}\
+\
+      if (currentAudioObj) \{ currentAudioObj.pause(); currentAudioObj = null; \}\
+      showLoader(true);\
+\
+      try \{\
+        const prosody = await buildProsodyContextWithGemini(query, subtext);\
+        const dialectList = JSON.parse(localStorage.getItem('saturiQ_dialectData') || '[]');\
+        const normQuery = query.replace(/[\\s\\?\\!\\.\\,~]/g, '');\
+        const matched = dialectList.find(d => d.sentence === query || d.sentence.replace(/[\\s\\?\\!\\.\\,~]/g, '') === normQuery);\
+\
+        let finalAp = matched ? matched.ap : '';\
+        let finalDesc = (matched && matched.desc) ? matched.desc : buildRuleBasedGuide(query);\
+        if (prosody.contextNote) finalDesc = `[\uc0\u49345 \u54889  \u50672 \u52636  \u48152 \u50689 ] $\{prosody.contextNote\} $\{finalDesc\}`;\
+        const verifiedTones = (matched && !subtext) ? (matched.tones || []) : [];\
+        const isVerified = Boolean(matched && !subtext);\
+\
+        const arrayBuffer = await fetchTypecastAudioBuffer(query, prosody);\
+        const audioUrl = URL.createObjectURL(new Blob([arrayBuffer], \{ type: 'audio/mp3' \}));\
+\
+        showLoader(false);\
+        notFoundArea.classList.add('hidden');\
+        resultArea.classList.remove('hidden');\
+\
+        const badge = document.getElementById('resSourceBadge');\
+        badge.className = isVerified ? 'source-badge source-verified' : 'source-badge source-tts';\
+        badge.textContent = isVerified ? '\uc0\u9989  \u44288 \u47532 \u51088  \u44160 \u51613  \u45936 \u51060 \u53552 ' : '\u55357 \u56586  \u51088 \u46041  \u52628 \u52636  \u49457 \u51312  \u48660 \u47197  (\u44160 \u49688  \u45824 \u44592 )';\
+\
+        document.getElementById('resSentence').textContent = `"$\{query\}"`;\
+        document.getElementById('resDesc').textContent = finalDesc;\
+\
+        const ctxBox = document.getElementById('resContextPill');\
+        if (subtext) \{\
+          ctxBox.classList.remove('hidden');\
+          ctxBox.innerHTML = `<strong style="color:var(--theme-purple);">\uc0\u55356 \u57261  \u51201 \u50857 \u46108  \u49345 \u54889  \u51648 \u47928 :</strong> <span>$\{subtext\}</span>`;\
+        \} else \{\
+          ctxBox.classList.add('hidden');\
+        \}\
+\
+        const bookmarks = JSON.parse(localStorage.getItem('saturiQ_bookmarks') || '[]');\
+        const isBm = bookmarks.some(b => b.userId === currentUser.id && b.sentence === query);\
+        if (currentUser.role !== 'ADMIN') updateBookmarkButtonUI(isBm);\
+\
+        renderApChipsUI(finalAp);\
+        const computedTones = await buildSyllableBlocks(arrayBuffer, query, verifiedTones);\
+\
+        currentAnalyzedItem = \{ sentence: query, subtext, prosody, ap: finalAp, desc: finalDesc, verifiedTones, computedTones, isVerified, isBookmarked: isBm, audioUrl \};\
+        playSyncedAudio(1.0);\
+      \} catch (err) \{\
+        showLoader(false);\
+        resultArea.classList.add('hidden');\
+        notFoundArea.classList.remove('hidden');\
+        document.getElementById('notFoundMsg').textContent = '\uc0\u51020 \u49457  \u49373 \u49457  \u51473  \u50724 \u47448 \u44032  \u48156 \u49373 \u54664 \u49845 \u45768 \u45796 : ' + err.message;\
+      \}\
+    \}\
+\
+    function renderApChipsUI(apText) \{\
+      const chipsContainer = document.getElementById('resApChips');\
+      if (!apText) \{ chipsContainer.classList.add('hidden'); return; \}\
+      chipsContainer.classList.remove('hidden');\
+      chipsContainer.innerHTML = apText.split(/\\s+/).map(t => t === '-' ? `<span class="ap-dash">-</span>` : `<span class="ap-chip $\{t.toUpperCase().includes('H') ? 'ap-H' : 'ap-L'\}">$\{t\}</span>`).join('');\
+    \}\
+\
+    // =========================================================\
+    // \uc0\u44288 \u47532 \u51088  \u54032 \u51221  & \u45936 \u51060 \u53552  \u44288 \u47532 \
+    // =========================================================\
+    function buildAutoApString(sentence, tones) \{\
+      const words = sentence.replace(/[\\?\\!\\.\\,~]/g, '').trim().split(/\\s+/);\
+      let idx = 0;\
+      return words.map(w => \{\
+        const arr = [];\
+        for (let j = 0; j < w.length; j++) arr.push(tones[idx++] || 'M');\
+        return arr.join(' ');\
+      \}).filter(Boolean).join(' - ');\
+    \}\
+\
+    function saveDialectToLocal(sentence, ap, desc, tones) \{\
+      const list = JSON.parse(localStorage.getItem('saturiQ_dialectData') || '[]');\
+      const finalAp = ap.trim() || buildAutoApString(sentence, tones);\
+      const now = new Date().toLocaleString('ko-KR');\
+      const idx = list.findIndex(d => d.sentence === sentence);\
+      const item = \{ sentence, ap: finalAp, desc, tones, date: now \};\
+      if (idx > -1) list[idx] = item;\
+      else list.unshift(item);\
+      localStorage.setItem('saturiQ_dialectData', JSON.stringify(list));\
+      return finalAp;\
+    \}\
+\
+    function approveCurrentAnalysis() \{\
+      if (!currentAnalyzedItem || currentUser.role !== 'ADMIN') return;\
+      const savedAp = saveDialectToLocal(currentAnalyzedItem.sentence, currentAnalyzedItem.ap, currentAnalyzedItem.desc, currentAnalyzedItem.computedTones);\
+      currentAnalyzedItem.isVerified = true;\
+      currentAnalyzedItem.ap = savedAp;\
+      renderApChipsUI(savedAp);\
+      const badge = document.getElementById('resSourceBadge');\
+      badge.className = 'source-badge source-verified';\
+      badge.textContent = '\uc0\u9989  \u44288 \u47532 \u51088  \u44160 \u51613  \u45936 \u51060 \u53552 ';\
+      showToast('\uc0\u44288 \u47532 \u51088  \u44160 \u51613  \u45936 \u51060 \u53552 \u47196  \u46321 \u47197 \u46104 \u50632 \u49845 \u45768 \u45796 !');\
+    \}\
+\
+    function sendCurrentAnalysisToEditor() \{\
+      if (!currentAnalyzedItem || currentUser.role !== 'ADMIN') return;\
+      const \{ sentence, ap, desc, computedTones \} = currentAnalyzedItem;\
+      switchTab('adminData');\
+      document.getElementById('adminFormTitle').textContent = '\uc0\u48516 \u49437  \u44208 \u44284  \u44368 \u51221  \u48143  \u44160 \u51613  \u45936 \u51060 \u53552  \u46321 \u47197 ';\
+      document.getElementById('cancelEditBtn').classList.remove('hidden');\
+      document.getElementById('adminSentence').value = sentence;\
+      document.getElementById('adminAp').value = ap;\
+      document.getElementById('adminDesc').value = desc;\
+      syncAdminToneEditor(computedTones);\
+      showToast('\uc0\u49457 \u51312  \u48660 \u47197 \u44284  \u54644 \u49444 \u51012  \u49688 \u51221 \u54620  \u46244  \u51200 \u51109 \u54616 \u49464 \u50836 .');\
+    \}\
+\
+    function syncAdminToneEditor(presetTones) \{\
+      const syllables = document.getElementById('adminSentence').value.replace(/[\\s\\?\\!\\.\\,~]/g, '').split('');\
+      const grid = document.getElementById('adminToneEditorGrid');\
+      if (syllables.length === 0) \{\
+        adminEditingTones = [];\
+        grid.innerHTML = `<div style="font-size:13px; color:var(--text-secondary); padding:10px 0;">\uc0\u50948  \u51077 \u47141 \u52285 \u50640  \u45824 \u49324 \u47484  \u51077 \u47141 \u54616 \u47732  \u51020 \u51208 \u48324  H/M/L \u49440 \u53469  \u48260 \u53948 \u51060  \u45208 \u53440 \u45225 \u45768 \u45796 .</div>`;\
+        return;\
+      \}\
+      adminEditingTones = syllables.map((_, idx) => (Array.isArray(presetTones) && presetTones[idx]) || adminEditingTones[idx] || 'M');\
+      grid.innerHTML = syllables.map((char, idx) => `\
+        <div class="tone-edit-col">\
+          <div class="tone-edit-char">$\{char\}</div>\
+          <button type="button" class="tone-choice-btn $\{adminEditingTones[idx] === 'H' ? 'active-H' : ''\}" onclick="setAdminSyllableTone($\{idx\}, 'H')">\uc0\u44256 (H)</button>\
+          <button type="button" class="tone-choice-btn $\{adminEditingTones[idx] === 'M' ? 'active-M' : ''\}" onclick="setAdminSyllableTone($\{idx\}, 'M')">\uc0\u51473 (M)</button>\
+          <button type="button" class="tone-choice-btn $\{adminEditingTones[idx] === 'L' ? 'active-L' : ''\}" onclick="setAdminSyllableTone($\{idx\}, 'L')">\uc0\u51200 (L)</button>\
+        </div>\
+      `).join('');\
+    \}\
+\
+    function setAdminSyllableTone(idx, tone) \{\
+      adminEditingTones[idx] = tone;\
+      syncAdminToneEditor();\
+      document.getElementById('adminAp').value = buildAutoApString(document.getElementById('adminSentence').value, adminEditingTones);\
+    \}\
+\
+    function resetAdminForm() \{\
+      document.getElementById('adminFormTitle').textContent = '\uc0\u44288 \u47532 \u51088  \u44160 \u51613  \u45936 \u51060 \u53552  \u46321 \u47197  \u48143  \u49457 \u51312  \u48660 \u47197  \u49688 \u51221 ';\
+      document.getElementById('cancelEditBtn').classList.add('hidden');\
+      document.getElementById('adminSentence').value = '';\
+      document.getElementById('adminAp').value = '';\
+      document.getElementById('adminDesc').value = '';\
+      adminEditingTones = [];\
+      syncAdminToneEditor();\
+    \}\
+\
+    function registerDialectData() \{\
+      const sentence = document.getElementById('adminSentence').value.trim();\
+      const ap = document.getElementById('adminAp').value.trim();\
+      const desc = document.getElementById('adminDesc').value.trim();\
+      if (!sentence || !desc) return showToast('\uc0\u48169 \u50616  \u45824 \u49324 \u50752  \u50613 \u50577  \u54644 \u49444 \u51012  \u47784 \u46160  \u51077 \u47141 \u54644  \u51452 \u49464 \u50836 .');\
+      saveDialectToLocal(sentence, ap, desc, adminEditingTones);\
+      resetAdminForm();\
+      loadAdminData();\
+      showToast('\uc0\u44288 \u47532 \u51088  \u44160 \u51613  \u45936 \u51060 \u53552 \u47196  \u51200 \u51109 \u46104 \u50632 \u49845 \u45768 \u45796 !');\
+    \}\
+\
+    function loadAdminData() \{\
+      const list = JSON.parse(localStorage.getItem('saturiQ_dialectData') || '[]');\
+      const container = document.getElementById('adminDataList');\
+      container.innerHTML = list.map((item, idx) => `\
+        <div class="sentence-item">\
+          <div class="sentence-content">\
+            <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">\
+              <span class="source-badge source-verified">\uc0\u9989  \u44160 \u51613 \u46120 </span>\
+              <div class="sentence-text" style="margin-bottom:0;">$\{item.sentence\}</div>\
+            </div>\
+            $\{item.ap ? `<div class="sentence-ap">$\{item.ap\}</div>` : ''\}\
+            <div class="sentence-desc">$\{item.desc\}</div>\
+            <div class="sentence-date">\uc0\u46321 \u47197 \u51068 : $\{item.date\}</div>\
+          </div>\
+          <div style="display:flex; flex-direction:column; gap:6px;">\
+            <button class="btn btn-outlined btn-sm" onclick="editDialectItem($\{idx\})">\uc0\u49688 \u51221 </button>\
+            <button class="btn btn-danger btn-sm" onclick="removeDialectData($\{idx\})">\uc0\u49325 \u51228 </button>\
+          </div>\
+        </div>\
+      `).join('');\
+    \}\
+\
+    function editDialectItem(idx) \{\
+      const list = JSON.parse(localStorage.getItem('saturiQ_dialectData') || '[]');\
+      const item = list[idx];\
+      if (!item) return;\
+      document.getElementById('adminFormTitle').textContent = '\uc0\u44288 \u47532 \u51088  \u44160 \u51613  \u45936 \u51060 \u53552  \u49688 \u51221  \u51473 ';\
+      document.getElementById('cancelEditBtn').classList.remove('hidden');\
+      document.getElementById('adminSentence').value = item.sentence;\
+      document.getElementById('adminAp').value = item.ap;\
+      document.getElementById('adminDesc').value = item.desc;\
+      syncAdminToneEditor(item.tones);\
+    \}\
+\
+    function removeDialectData(idx) \{\
+      if (!confirm('\uc0\u49325 \u51228 \u54616 \u49884 \u44192 \u49845 \u45768 \u44620 ?')) return;\
+      const list = JSON.parse(localStorage.getItem('saturiQ_dialectData') || '[]');\
+      list.splice(idx, 1);\
+      localStorage.setItem('saturiQ_dialectData', JSON.stringify(list));\
+      loadAdminData();\
+    \}\
+\
+    // =========================================================\
+    // \uc0\u48513 \u47560 \u53356  \u48143  \u47928 \u51032  \u51228 \u48372  (localStorage \u44592 \u48152 )\
+    // =========================================================\
+    function updateBookmarkButtonUI(isBm) \{\
+      const btn = document.getElementById('bookmarkActionBtn');\
+      btn.className = isBm ? 'btn btn-bookmark-active btn-sm' : 'btn btn-outlined btn-sm';\
+      btn.querySelector('.material-icons').textContent = isBm ? 'bookmark' : 'bookmark_border';\
+      document.getElementById('bookmarkBtnText').textContent = isBm ? '\uc0\u48513 \u47560 \u53356 \u46120 ' : '\u48513 \u47560 \u53356  \u51200 \u51109 ';\
+    \}\
+\
+    function handleToggleBookmark() \{\
+      if (!currentAnalyzedItem) return;\
+      const list = JSON.parse(localStorage.getItem('saturiQ_bookmarks') || '[]');\
+      const idx = list.findIndex(b => b.userId === currentUser.id && b.sentence === currentAnalyzedItem.sentence);\
+      if (idx > -1) \{\
+        list.splice(idx, 1);\
+        updateBookmarkButtonUI(false);\
+        showToast('\uc0\u48513 \u47560 \u53356 \u44032  \u54644 \u51228 \u46104 \u50632 \u49845 \u45768 \u45796 .');\
+      \} else \{\
+        list.unshift(\{ userId: currentUser.id, sentence: currentAnalyzedItem.sentence, ap: currentAnalyzedItem.ap, desc: currentAnalyzedItem.desc, date: new Date().toLocaleString('ko-KR') \});\
+        updateBookmarkButtonUI(true);\
+        showToast('\uc0\u48513 \u47560 \u53356 \u50640  \u51200 \u51109 \u46104 \u50632 \u49845 \u45768 \u45796 .');\
+      \}\
+      localStorage.setItem('saturiQ_bookmarks', JSON.stringify(list));\
+    \}\
+\
+    function loadBookmarks() \{\
+      const list = JSON.parse(localStorage.getItem('saturiQ_bookmarks') || '[]').filter(b => b.userId === currentUser.id);\
+      const container = document.getElementById('bookmarkList');\
+      if (list.length === 0) \{\
+        container.innerHTML = `<p style="text-align:center; color:var(--text-secondary); padding:32px 0;">\uc0\u50500 \u51649  \u48513 \u47560 \u53356 \u54620  \u47928 \u51109 \u51060  \u50630 \u49845 \u45768 \u45796 .</p>`;\
+        return;\
+      \}\
+      container.innerHTML = list.map(item => `\
+        <div class="sentence-item">\
+          <div class="sentence-content">\
+            <div class="sentence-text">$\{item.sentence\}</div>\
+            $\{item.ap ? `<div class="sentence-ap">$\{item.ap\}</div>` : ''\}\
+            <div class="sentence-desc">$\{item.desc\}</div>\
+            <div class="sentence-date">\uc0\u51200 \u51109 \u51068 : $\{item.date\}</div>\
+          </div>\
+          <button class="btn btn-danger btn-sm" onclick="removeBookmark('$\{item.sentence.replace(/'/g, "\\\\'")\}')">\uc0\u54644 \u51228 </button>\
+        </div>\
+      `).join('');\
+    \}\
+\
+    function removeBookmark(sentence) \{\
+      const list = JSON.parse(localStorage.getItem('saturiQ_bookmarks') || '[]').filter(b => !(b.userId === currentUser.id && b.sentence === sentence));\
+      localStorage.setItem('saturiQ_bookmarks', JSON.stringify(list));\
+      loadBookmarks();\
+    \}\
+\
+    function goReportCurrentSentence() \{\
+      if (!currentAnalyzedItem) return;\
+      switchTab('inquiry');\
+      document.getElementById('inquirySentence').value = currentAnalyzedItem.sentence;\
+      document.getElementById('inquiryContent').focus();\
+    \}\
+\
+    function handleSubmitInquiry() \{\
+      const category = document.getElementById('inquiryCategory').value;\
+      const sentence = document.getElementById('inquirySentence').value.trim() || '-';\
+      const content = document.getElementById('inquiryContent').value.trim();\
+      if (!content) return showToast('\uc0\u51228 \u48372  \u45236 \u50857 \u51012  \u51077 \u47141 \u54644  \u51452 \u49464 \u50836 .');\
+      const list = JSON.parse(localStorage.getItem('saturiQ_inquiries') || '[]');\
+      list.unshift(\{ date: new Date().toLocaleString('ko-KR'), userId: currentUser.id, category, sentence, content, status: '\uc0\u45824 \u44592 \u51473 ' \});\
+      localStorage.setItem('saturiQ_inquiries', JSON.stringify(list));\
+      document.getElementById('inquirySentence').value = '';\
+      document.getElementById('inquiryContent').value = '';\
+      showToast('\uc0\u51228 \u48372 \u44032  \u51217 \u49688 \u46104 \u50632 \u49845 \u45768 \u45796 !');\
+    \}\
+\
+    function loadAdminInquiries() \{\
+      const list = JSON.parse(localStorage.getItem('saturiQ_inquiries') || '[]');\
+      const container = document.getElementById('adminInquiryList');\
+      if (list.length === 0) \{\
+        container.innerHTML = `<p style="text-align:center; color:var(--text-secondary); padding:32px 0;">\uc0\u51217 \u49688 \u46108  \u51228 \u48372 \u44032  \u50630 \u49845 \u45768 \u45796 .</p>`;\
+        return;\
+      \}\
+      container.innerHTML = list.map((inq, idx) => `\
+        <div class="sentence-item">\
+          <div class="sentence-content">\
+            <div style="display:flex; gap:8px; align-items:center; margin-bottom:6px;">\
+              <span class="status-badge $\{inq.status === '\uc0\u52376 \u47532 \u50756 \u47308 ' ? 'status-done' : 'status-wait'\}">$\{inq.status\}</span>\
+              <span class="sentence-ap" style="margin-bottom:0;">$\{inq.category\}</span>\
+              <span style="font-size:13px;">\uc0\u51089 \u49457 \u51088 : $\{inq.userId\}</span>\
+            </div>\
+            <div class="sentence-desc" style="color:var(--text-primary);">$\{inq.content\}</div>\
+            <div class="sentence-date">$\{inq.date\}</div>\
+          </div>\
+          <div style="display:flex; flex-direction:column; gap:6px;">\
+            <button class="btn btn-outlined btn-sm" onclick="toggleInqStatus($\{idx\})">\uc0\u49345 \u53468 \u48320 \u44221 </button>\
+            <button class="btn btn-danger btn-sm" onclick="deleteInq($\{idx\})">\uc0\u49325 \u51228 </button>\
+          </div>\
+        </div>\
+      `).join('');\
+    \}\
+\
+    function toggleInqStatus(idx) \{\
+      const list = JSON.parse(localStorage.getItem('saturiQ_inquiries') || '[]');\
+      list[idx].status = list[idx].status === '\uc0\u52376 \u47532 \u50756 \u47308 ' ? '\u45824 \u44592 \u51473 ' : '\u52376 \u47532 \u50756 \u47308 ';\
+      localStorage.setItem('saturiQ_inquiries', JSON.stringify(list));\
+      loadAdminInquiries();\
+    \}\
+\
+    function deleteInq(idx) \{\
+      const list = JSON.parse(localStorage.getItem('saturiQ_inquiries') || '[]');\
+      list.splice(idx, 1);\
+      localStorage.setItem('saturiQ_inquiries', JSON.stringify(list));\
+      loadAdminInquiries();\
+    \}\
+  </script>\
+</body>\
+</html>}
